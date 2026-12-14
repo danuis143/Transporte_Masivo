@@ -1,0 +1,76 @@
+|--- categoricas__congestion_baja <= 0.50
+|   |--- categoricas__congestion_alta <= 0.50
+|   |   |--- numericas__lluvia <= 0.50
+|   |   |   |--- numericas__pasajeros_estimados <= 84.50
+|   |   |   |   |--- numericas__hora <= 9.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numericas__hora >  9.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- numericas__pasajeros_estimados >  84.50
+|   |   |   |   |--- numericas__duracion_base_min <= 20.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numericas__duracion_base_min >  20.50
+|   |   |   |   |   |--- class: 1
+|   |   |--- numericas__lluvia >  0.50
+|   |   |   |--- numericas__pasajeros_estimados <= 98.50
+|   |   |   |   |--- numericas__duracion_base_min <= 28.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numericas__duracion_base_min >  28.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- numericas__pasajeros_estimados >  98.50
+|   |   |   |   |--- numericas__duracion_base_min <= 23.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numericas__duracion_base_min >  23.00
+|   |   |   |   |   |--- class: 1
+|   |--- categoricas__congestion_alta >  0.50
+|   |   |--- numericas__pasajeros_estimados <= 60.50
+|   |   |   |--- numericas__lluvia <= 0.50
+|   |   |   |   |--- numericas__pasajeros_estimados <= 50.00
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numericas__pasajeros_estimados >  50.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- numericas__lluvia >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- numericas__pasajeros_estimados >  60.50
+|   |   |   |--- numericas__lluvia <= 0.50
+|   |   |   |   |--- numericas__pasajeros_estimados <= 83.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numericas__pasajeros_estimados >  83.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- numericas__lluvia >  0.50
+|   |   |   |   |--- numericas__pasajeros_estimados <= 99.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numericas__pasajeros_estimados >  99.00
+|   |   |   |   |   |--- class: 1
+|--- categoricas__congestion_baja >  0.50
+|   |--- numericas__pasajeros_estimados <= 89.50
+|   |   |--- numericas__lluvia <= 0.50
+|   |   |   |--- numericas__hora <= 9.50
+|   |   |   |   |--- numericas__hora <= 6.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numericas__hora >  6.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- numericas__hora >  9.50
+|   |   |   |   |--- numericas__pasajeros_estimados <= 69.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numericas__pasajeros_estimados >  69.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- numericas__lluvia >  0.50
+|   |   |   |--- numericas__pasajeros_estimados <= 70.00
+|   |   |   |   |--- numericas__pasajeros_estimados <= 42.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numericas__pasajeros_estimados >  42.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- numericas__pasajeros_estimados >  70.00
+|   |   |   |   |--- class: 0
+|   |--- numericas__pasajeros_estimados >  89.50
+|   |   |--- numericas__lluvia <= 0.50
+|   |   |   |--- numericas__dia_semana <= 4.50
+|   |   |   |   |--- numericas__hora <= 16.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numericas__hora >  16.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- numericas__dia_semana >  4.50
+|   |   |   |   |--- class: 0
+|   |   |--- numericas__lluvia >  0.50
+|   |   |   |--- class: 1

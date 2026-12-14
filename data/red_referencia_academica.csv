@@ -1,0 +1,18 @@
+origen,destino,minutos_base_tramo,linea
+Portal 80,Quirigua,6,Occidente
+Quirigua,Avenida 68,7,Occidente
+Avenida 68,Polo,6,Occidente
+Polo,NQS Calle 75,6,NQS
+Portal Norte,Alcalá,7,Norte
+Alcalá,Calle 100,6,Norte
+Calle 100,Héroes,7,Norte
+Héroes,Calle 72,7,Enlace
+Calle 72,Calle 26,10,Enlace
+Calle 26,Museo del Oro,8,Centro
+Museo del Oro,Las Aguas,5,Centro
+NQS Calle 75,Ricaurte,10,NQS
+Ricaurte,Avenida Jiménez,7,NQS
+Avenida Jiménez,Museo del Oro,4,Centro
+Polo,Héroes,9,Enlace
+NQS Calle 75,Calle 72,7,Enlace
+Ricaurte,Calle 26,8,Enlace

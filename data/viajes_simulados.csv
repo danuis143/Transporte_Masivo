@@ -1,0 +1,1501 @@
+﻿id_viaje,origen,destino,dia_semana,hora,lluvia,congestion,pasajeros_estimados,transbordos,duracion_base_min,demora_min_simulada,demora_alta
+1,Avenida 68,Portal 80,3,12,0,baja,25,0,13,2.05,0
+2,Portal Norte,Polo,0,14,0,baja,88,0,29,2.82,0
+3,Calle 72,Portal Norte,3,12,0,baja,91,0,27,2.41,0
+4,Calle 100,Avenida Jiménez,2,17,0,alta,91,1,36,14.82,1
+5,Las Aguas,Calle 72,3,5,0,media,52,0,23,3.66,0
+6,Quirigua,Avenida Jiménez,3,6,1,baja,78,1,36,6.17,0
+7,Las Aguas,Polo,1,12,0,baja,45,0,32,2.89,0
+8,Portal Norte,Portal 80,2,21,0,baja,85,1,48,4.09,0
+9,Portal 80,Ricaurte,3,16,0,media,84,1,35,9.25,0
+10,Calle 100,NQS Calle 75,4,12,0,media,54,0,21,6.86,0
+11,Museo del Oro,Las Aguas,5,15,1,media,90,0,5,10.17,1
+12,Calle 26,Ricaurte,1,5,1,baja,69,0,8,9.06,0
+13,Avenida 68,Museo del Oro,6,19,0,media,45,1,33,5.65,0
+14,Avenida 68,NQS Calle 75,5,18,0,baja,65,0,12,3.72,0
+15,Polo,Héroes,1,13,0,media,15,0,9,0.0,0
+16,Ricaurte,Calle 72,6,11,0,media,53,0,17,12.24,1
+17,Portal 80,Calle 100,5,17,1,baja,54,1,35,11.36,1
+18,Polo,Héroes,2,17,0,baja,60,0,9,4.31,0
+19,Héroes,Polo,2,12,0,media,34,0,9,6.72,0
+20,Portal 80,Museo del Oro,3,8,0,baja,147,1,46,4.34,0
+21,Avenida Jiménez,Portal 80,6,21,1,media,58,1,42,4.9,0
+22,Héroes,Museo del Oro,5,13,1,media,152,0,25,17.16,1
+23,Avenida Jiménez,Museo del Oro,5,13,1,media,46,0,4,9.5,0
+24,Calle 100,Calle 72,6,5,1,media,15,0,14,8.02,0
+25,Calle 26,Avenida 68,5,16,0,baja,50,0,29,0.0,0
+26,Calle 100,Polo,3,7,0,alta,129,0,16,12.99,1
+27,Avenida Jiménez,Ricaurte,4,10,1,alta,78,0,7,13.72,1
+28,Calle 26,Las Aguas,6,22,0,media,69,0,13,5.36,0
+29,Las Aguas,Avenida 68,0,10,0,baja,77,1,38,10.48,1
+30,Calle 72,Polo,6,5,1,baja,116,0,13,7.43,0
+31,Avenida Jiménez,Polo,5,15,1,baja,84,0,23,4.66,0
+32,Portal Norte,Las Aguas,1,12,1,baja,67,1,50,10.69,1
+33,Avenida 68,Quirigua,6,14,0,baja,54,0,7,5.72,0
+34,NQS Calle 75,Avenida 68,0,19,1,alta,89,0,12,17.68,1
+35,Avenida 68,Las Aguas,2,16,1,alta,97,1,38,22.47,1
+36,Quirigua,Avenida Jiménez,0,20,1,baja,140,1,36,20.26,1
+37,Avenida Jiménez,Quirigua,3,19,0,baja,140,1,36,5.95,0
+38,Héroes,Calle 100,1,13,0,media,49,0,7,1.62,0
+39,Avenida 68,NQS Calle 75,1,20,1,baja,32,0,12,14.63,1
+40,Ricaurte,Héroes,0,20,0,baja,116,0,24,0.0,0
+41,Portal Norte,Avenida Jiménez,4,21,1,baja,23,1,49,6.44,0
+42,Polo,Avenida Jiménez,1,8,1,alta,134,0,23,22.9,1
+43,Portal 80,Calle 26,5,14,0,baja,62,1,42,13.1,1
+44,Portal Norte,NQS Calle 75,2,22,1,baja,72,1,34,1.97,0
+45,Portal Norte,Avenida 68,2,5,1,alta,78,1,35,12.18,1
+46,Portal Norte,Calle 26,5,15,0,media,61,1,37,6.26,0
+47,Calle 26,Las Aguas,5,20,0,media,73,0,13,4.15,0
+48,Ricaurte,Héroes,2,7,1,media,129,0,24,14.8,1
+49,Calle 72,Héroes,1,17,0,alta,155,0,7,24.38,1
+50,Calle 26,Héroes,5,22,0,media,56,0,17,6.33,0
+51,Calle 26,Avenida 68,0,18,0,alta,106,0,29,21.8,1
+52,NQS Calle 75,Avenida Jiménez,5,16,1,alta,62,0,17,10.28,1
+53,Portal Norte,Avenida Jiménez,3,15,0,alta,65,1,49,7.34,0
+54,Alcalá,Polo,4,14,1,media,83,0,22,0.0,0
+55,NQS Calle 75,Las Aguas,6,18,0,media,47,0,26,9.0,0
+56,Ricaurte,Portal 80,0,17,0,media,86,1,35,14.6,1
+57,Polo,Calle 72,5,21,1,baja,60,0,13,5.1,0
+58,Ricaurte,Polo,6,6,0,baja,109,0,16,0.0,0
+59,Ricaurte,Quirigua,4,19,0,alta,129,0,29,21.6,1
+60,Ricaurte,Héroes,5,9,0,baja,113,0,24,1.72,0
+61,Alcalá,Las Aguas,5,13,1,media,41,1,43,14.08,1
+62,Portal 80,Las Aguas,5,18,1,alta,66,1,51,15.35,1
+63,Portal Norte,Polo,4,6,0,alta,126,0,29,18.48,1
+64,Portal Norte,Quirigua,1,9,1,alta,128,1,42,21.35,1
+65,Calle 26,NQS Calle 75,0,5,1,media,26,0,17,3.29,0
+66,Alcalá,Calle 26,0,9,0,alta,109,0,30,21.61,1
+67,Portal Norte,Portal 80,3,5,1,media,105,1,48,14.31,1
+68,Avenida Jiménez,Avenida 68,1,13,0,baja,54,0,29,5.58,0
+69,Las Aguas,Ricaurte,3,16,0,baja,100,0,16,0.0,0
+70,Héroes,Alcalá,0,11,1,alta,45,0,13,17.89,1
+71,Calle 100,NQS Calle 75,3,15,0,baja,20,0,21,6.7,0
+72,Avenida Jiménez,Calle 100,6,12,1,media,75,1,36,21.21,1
+73,Avenida 68,Ricaurte,6,7,1,media,74,0,22,10.37,1
+74,Ricaurte,Calle 100,2,7,1,media,70,0,31,11.06,1
+75,Héroes,Calle 26,1,13,0,media,52,0,17,4.64,0
+76,Calle 100,Museo del Oro,2,16,0,media,69,0,32,8.91,0
+77,Las Aguas,Calle 72,5,14,0,alta,63,0,23,10.8,1
+78,Polo,Calle 26,2,9,0,media,122,0,23,14.73,1
+79,Portal Norte,Ricaurte,0,6,0,baja,132,1,44,0.32,0
+80,Quirigua,Calle 100,5,12,0,baja,91,0,29,0.0,0
+81,NQS Calle 75,Avenida 68,3,11,0,media,48,0,12,8.15,0
+82,Quirigua,Avenida Jiménez,2,18,0,baja,127,1,36,10.32,1
+83,Héroes,Avenida Jiménez,2,7,0,media,77,0,29,15.35,1
+84,NQS Calle 75,Portal 80,3,14,0,baja,68,0,25,2.89,0
+85,Héroes,Las Aguas,2,7,0,baja,57,0,30,7.4,0
+86,Ricaurte,Avenida Jiménez,4,22,0,baja,15,0,7,0.0,0
+87,Portal 80,NQS Calle 75,2,16,0,baja,73,0,25,7.64,0
+88,Quirigua,NQS Calle 75,5,21,0,media,126,0,19,8.68,0
+89,Quirigua,Héroes,0,15,0,media,49,0,22,1.83,0
+90,Alcalá,Portal 80,6,22,0,baja,92,1,41,7.61,0
+91,Calle 100,Alcalá,4,21,0,media,62,0,6,7.07,0
+92,Héroes,Avenida Jiménez,4,14,0,media,102,0,29,6.63,0
+93,NQS Calle 75,Quirigua,1,17,0,alta,125,0,19,26.73,1
+94,Portal Norte,Quirigua,3,16,0,alta,67,1,42,16.85,1
+95,Portal 80,Ricaurte,4,18,1,baja,91,1,35,8.39,0
+96,Calle 26,Quirigua,3,20,0,baja,47,1,36,9.07,0
+97,Calle 100,Museo del Oro,1,19,0,baja,53,0,32,6.96,0
+98,Calle 72,Portal Norte,4,21,0,media,40,0,27,0.03,0
+99,Portal Norte,Calle 72,6,5,0,alta,65,0,27,12.98,1
+100,Calle 100,Ricaurte,0,14,0,alta,105,0,31,8.56,0
+101,Calle 72,Portal Norte,5,11,1,media,55,0,27,9.21,0
+102,Portal 80,Museo del Oro,1,20,1,baja,20,1,46,10.88,1
+103,Las Aguas,Ricaurte,5,10,1,media,15,0,16,11.18,1
+104,Calle 72,Las Aguas,3,8,1,media,70,0,23,15.93,1
+105,Alcalá,Las Aguas,6,13,1,media,15,1,43,11.89,1
+106,Museo del Oro,Las Aguas,1,22,0,baja,16,0,5,3.6,0
+107,Calle 26,Las Aguas,1,18,0,media,64,0,13,12.55,1
+108,Avenida Jiménez,Museo del Oro,6,11,1,media,76,0,4,9.43,0
+109,Museo del Oro,Héroes,6,13,0,media,49,0,25,4.06,0
+110,Las Aguas,Quirigua,3,8,1,alta,91,1,45,22.58,1
+111,Héroes,Quirigua,6,5,1,baja,15,0,22,1.37,0
+112,Ricaurte,Quirigua,3,9,0,baja,73,0,29,4.05,0
+113,Polo,Alcalá,3,17,0,media,123,0,22,11.51,1
+114,Calle 26,Avenida Jiménez,6,12,1,media,28,0,12,2.81,0
+115,Calle 72,Héroes,3,19,1,media,35,0,7,5.64,0
+116,Portal 80,Portal Norte,1,11,0,alta,30,1,48,7.79,0
+117,Polo,Portal Norte,4,7,1,alta,108,0,29,24.44,1
+118,Portal Norte,Alcalá,0,7,0,media,139,0,7,7.37,0
+119,Portal Norte,NQS Calle 75,1,5,0,baja,53,1,34,0.0,0
+120,Calle 26,Portal 80,6,9,0,media,118,1,42,15.59,1
+121,Portal Norte,Polo,3,10,0,baja,84,0,29,5.81,0
+122,Portal Norte,Portal 80,0,20,0,baja,48,1,48,0.0,0
+123,Polo,Portal 80,5,18,0,media,65,0,19,7.02,0
+124,Calle 26,Polo,1,6,0,alta,102,0,23,15.45,1
+125,Las Aguas,Ricaurte,2,15,0,alta,58,0,16,6.29,0
+126,Avenida Jiménez,Avenida 68,0,17,0,media,115,0,29,2.65,0
+127,Alcalá,Avenida Jiménez,1,15,0,baja,39,1,42,0.0,0
+128,Las Aguas,Calle 100,4,18,0,media,100,1,37,5.59,0
+129,Avenida Jiménez,Héroes,6,14,0,media,49,0,29,3.21,0
+130,Alcalá,Portal 80,2,16,0,baja,69,1,41,3.33,0
+131,NQS Calle 75,Avenida Jiménez,6,20,1,media,15,0,17,10.55,1
+132,NQS Calle 75,Portal Norte,3,12,0,media,76,1,34,14.97,1
+133,Héroes,Avenida 68,4,21,0,baja,107,0,15,12.21,1
+134,Héroes,Portal Norte,6,8,1,media,62,0,20,11.09,1
+135,Calle 26,Museo del Oro,3,15,0,media,54,0,8,3.49,0
+136,Avenida 68,Museo del Oro,2,11,0,baja,75,1,33,4.93,0
+137,Calle 72,Alcalá,5,22,1,media,67,0,20,7.13,0
+138,Las Aguas,Calle 100,1,22,0,media,63,1,37,8.8,0
+139,Las Aguas,Alcalá,1,22,0,baja,64,1,43,2.01,0
+140,NQS Calle 75,Calle 26,6,10,0,alta,31,0,17,5.88,0
+141,Avenida 68,Museo del Oro,6,7,0,baja,15,1,33,0.0,0
+142,Calle 26,Héroes,1,14,1,baja,96,0,17,3.92,0
+143,Las Aguas,Portal 80,5,10,0,media,60,1,51,15.34,1
+144,Calle 72,NQS Calle 75,0,12,0,baja,67,0,7,0.0,0
+145,Museo del Oro,Avenida Jiménez,0,12,1,media,99,0,4,18.51,1
+146,Héroes,Museo del Oro,1,17,1,baja,77,0,25,9.34,0
+147,Portal 80,Alcalá,1,14,0,media,58,1,41,7.9,0
+148,Calle 72,Héroes,6,8,0,alta,74,0,7,14.16,1
+149,Calle 100,Quirigua,6,9,1,alta,91,0,29,19.44,1
+150,Avenida 68,Alcalá,2,22,0,baja,15,0,28,3.54,0
+151,Ricaurte,Portal 80,5,13,0,baja,43,1,35,9.51,0
+152,Avenida Jiménez,Alcalá,4,16,0,alta,152,1,42,20.9,1
+153,Héroes,Las Aguas,5,16,0,baja,42,0,30,6.18,0
+154,Portal 80,Alcalá,1,12,0,baja,83,1,41,0.0,0
+155,Calle 72,Polo,2,13,0,media,78,0,13,0.0,0
+156,Museo del Oro,NQS Calle 75,4,6,0,baja,61,0,21,5.77,0
+157,Portal 80,Polo,3,22,0,baja,109,0,19,12.19,1
+158,Las Aguas,Portal 80,2,12,0,media,68,1,51,8.35,0
+159,Héroes,Calle 26,2,16,0,media,104,0,17,11.98,1
+160,Calle 26,Ricaurte,4,7,0,baja,66,0,8,10.87,1
+161,Avenida Jiménez,Portal 80,5,20,0,baja,56,1,42,1.44,0
+162,Calle 26,Calle 100,4,10,0,baja,83,0,24,0.0,0
+163,Polo,Ricaurte,5,15,0,baja,100,0,16,3.96,0
+164,Calle 100,Héroes,0,14,0,alta,94,0,7,9.79,0
+165,Avenida Jiménez,Ricaurte,2,20,0,media,68,0,7,2.17,0
+166,Portal Norte,Calle 26,6,12,0,alta,78,1,37,7.19,0
+167,Portal 80,Quirigua,0,18,0,media,108,0,6,12.36,1
+168,Calle 26,Héroes,4,13,0,baja,51,0,17,6.94,0
+169,Avenida Jiménez,Las Aguas,0,5,0,alta,62,0,9,10.42,1
+170,NQS Calle 75,Calle 26,2,7,0,media,110,0,17,17.04,1
+171,Calle 72,NQS Calle 75,2,21,1,baja,77,0,7,6.14,0
+172,Quirigua,Las Aguas,4,9,1,alta,123,1,45,21.66,1
+173,Museo del Oro,Las Aguas,2,14,0,alta,101,0,5,20.43,1
+174,NQS Calle 75,Polo,6,7,1,media,83,0,6,13.56,1
+175,Calle 72,Polo,2,11,0,alta,104,0,13,17.21,1
+176,Portal 80,Calle 100,5,17,0,alta,68,1,35,13.31,1
+177,Avenida 68,Portal Norte,2,7,1,baja,104,1,35,8.07,0
+178,Las Aguas,Portal Norte,0,6,0,alta,101,1,50,16.19,1
+179,Portal Norte,Alcalá,3,19,0,baja,99,0,7,11.55,1
+180,Museo del Oro,Las Aguas,5,10,0,media,116,0,5,0.0,0
+181,Calle 72,Calle 100,4,8,1,baja,92,0,14,14.36,1
+182,Polo,Alcalá,2,6,0,baja,87,0,22,8.27,0
+183,Calle 72,Portal Norte,6,20,0,baja,29,0,27,0.0,0
+184,Ricaurte,Quirigua,5,9,0,media,138,0,29,18.65,1
+185,Héroes,Alcalá,6,5,0,baja,35,0,13,1.03,0
+186,Museo del Oro,Avenida 68,3,11,0,baja,77,1,33,0.0,0
+187,Héroes,Museo del Oro,5,17,1,baja,55,0,25,7.8,0
+188,Portal 80,Alcalá,6,20,0,media,57,1,41,11.14,1
+189,Calle 100,Calle 26,3,15,0,baja,33,0,24,0.0,0
+190,Avenida 68,Avenida Jiménez,1,14,1,alta,44,0,29,12.7,1
+191,Calle 100,Alcalá,2,11,0,baja,59,0,6,0.0,0
+192,Polo,Calle 100,0,18,1,alta,68,0,16,24.85,1
+193,Portal 80,Quirigua,4,19,0,baja,119,0,6,10.05,1
+194,Las Aguas,Ricaurte,4,6,0,baja,70,0,16,0.0,0
+195,Ricaurte,Las Aguas,6,22,0,media,65,0,16,8.73,0
+196,Calle 100,Calle 72,0,22,0,media,115,0,14,5.8,0
+197,Héroes,Ricaurte,2,16,0,media,57,0,24,13.38,1
+198,Portal Norte,Ricaurte,3,11,0,media,46,1,44,11.31,1
+199,Alcalá,Calle 72,2,6,0,media,127,0,20,9.63,0
+200,Avenida Jiménez,Portal 80,1,14,0,alta,84,1,42,16.45,1
+201,Quirigua,Alcalá,5,22,0,media,65,1,35,4.55,0
+202,Calle 72,Ricaurte,3,21,1,media,15,0,17,0.74,0
+203,Héroes,Avenida Jiménez,3,5,0,alta,125,0,29,18.68,1
+204,Alcalá,Portal 80,1,17,0,media,111,1,41,16.36,1
+205,Avenida 68,Ricaurte,5,20,0,alta,15,0,22,14.54,1
+206,Las Aguas,Avenida Jiménez,3,9,0,alta,140,0,9,4.53,0
+207,Héroes,Avenida 68,6,7,0,baja,81,0,15,10.64,1
+208,Alcalá,Portal 80,3,21,0,media,42,1,41,4.85,0
+209,Avenida 68,Calle 72,0,16,0,media,56,0,19,8.05,0
+210,Museo del Oro,Alcalá,2,13,1,alta,73,1,38,19.36,1
+211,Ricaurte,Calle 72,4,6,0,alta,80,0,17,16.46,1
+212,Calle 72,NQS Calle 75,3,8,0,alta,113,0,7,12.69,1
+213,Las Aguas,Calle 26,2,21,0,alta,75,0,13,20.62,1
+214,Ricaurte,Alcalá,3,17,0,media,96,1,37,9.51,0
+215,Alcalá,Quirigua,2,22,1,baja,31,1,35,13.71,1
+216,Calle 26,Polo,4,7,0,alta,116,0,23,8.97,0
+217,Museo del Oro,Avenida 68,2,19,0,alta,148,1,33,25.76,1
+218,Portal 80,Las Aguas,3,13,0,baja,67,1,51,9.21,0
+219,Polo,Avenida 68,5,19,0,media,48,0,6,8.03,0
+220,Portal Norte,Héroes,6,10,1,media,82,0,20,4.11,0
+221,Alcalá,Calle 100,2,5,1,baja,85,0,6,7.54,0
+222,Avenida Jiménez,Calle 100,4,16,1,alta,170,1,36,18.12,1
+223,Ricaurte,Museo del Oro,0,11,1,media,94,0,11,11.57,1
+224,Avenida 68,Calle 26,3,7,1,media,109,0,29,10.89,1
+225,Avenida Jiménez,Héroes,5,9,1,alta,37,0,29,11.95,1
+226,Museo del Oro,Polo,3,14,0,media,15,0,27,0.2,0
+227,Las Aguas,Ricaurte,6,12,0,baja,60,0,16,2.88,0
+228,Alcalá,Museo del Oro,3,5,0,media,55,1,38,9.93,0
+229,Polo,NQS Calle 75,6,19,0,alta,67,0,6,19.88,1
+230,Calle 72,Héroes,4,19,0,media,117,0,7,15.69,1
+231,Las Aguas,Calle 72,3,18,1,alta,107,0,23,25.93,1
+232,Héroes,Calle 72,5,7,0,baja,127,0,7,0.0,0
+233,Avenida Jiménez,Portal 80,2,8,0,alta,113,1,42,21.67,1
+234,Portal Norte,Calle 26,2,18,0,baja,109,1,37,4.65,0
+235,Calle 72,Avenida 68,5,14,1,media,74,0,19,4.92,0
+236,NQS Calle 75,Avenida 68,3,8,0,media,143,0,12,14.18,1
+237,Las Aguas,Calle 100,5,12,0,baja,68,1,37,3.29,0
+238,Alcalá,Calle 100,2,17,0,media,110,0,6,7.08,0
+239,Calle 72,Las Aguas,0,16,0,alta,96,0,23,14.57,1
+240,Portal Norte,Las Aguas,3,11,1,baja,15,1,50,10.56,1
+241,Ricaurte,Héroes,5,15,0,baja,36,0,24,5.23,0
+242,Las Aguas,Avenida 68,6,18,0,alta,90,1,38,15.02,1
+243,Polo,Calle 26,4,15,0,media,81,0,23,8.37,0
+244,Calle 100,Quirigua,0,18,0,media,62,0,29,5.81,0
+245,NQS Calle 75,Avenida Jiménez,1,8,1,alta,108,0,17,16.57,1
+246,Portal 80,Ricaurte,1,12,1,alta,69,1,35,20.83,1
+247,Quirigua,Héroes,5,9,0,baja,21,0,22,0.0,0
+248,Ricaurte,Polo,3,15,0,baja,100,0,16,2.25,0
+249,Polo,Portal Norte,0,6,0,media,132,0,29,7.51,0
+250,Museo del Oro,Calle 72,3,12,0,media,43,0,18,7.84,0
+251,Avenida Jiménez,Héroes,1,12,1,media,63,0,29,16.06,1
+252,Héroes,Portal Norte,1,7,1,media,119,0,20,16.64,1
+253,Avenida Jiménez,Quirigua,4,19,1,media,106,1,36,13.05,1
+254,Las Aguas,Calle 100,1,21,0,baja,42,1,37,5.74,0
+255,NQS Calle 75,Portal 80,1,19,0,alta,33,0,25,21.88,1
+256,Las Aguas,Avenida Jiménez,6,20,1,media,69,0,9,10.18,1
+257,Portal 80,Avenida 68,0,21,0,alta,58,0,13,4.37,0
+258,Polo,Alcalá,5,7,1,baja,20,0,22,6.25,0
+259,NQS Calle 75,Las Aguas,6,15,0,alta,103,0,26,15.92,1
+260,Calle 72,Calle 26,3,9,1,alta,51,0,10,21.99,1
+261,Quirigua,Portal 80,2,22,0,media,100,0,6,3.97,0
+262,Museo del Oro,Calle 26,6,16,1,media,62,0,8,2.57,0
+263,Héroes,Quirigua,1,10,0,media,75,0,22,2.61,0
+264,Ricaurte,Polo,1,13,0,media,101,0,16,4.48,0
+265,Héroes,Calle 72,5,20,0,alta,48,0,7,3.78,0
+266,Alcalá,Las Aguas,5,9,0,baja,77,1,43,0.96,0
+267,Portal 80,Calle 100,2,9,0,alta,108,1,35,6.35,0
+268,Alcalá,Quirigua,3,6,0,alta,134,1,35,18.28,1
+269,Portal Norte,Portal 80,6,11,1,alta,68,1,48,14.76,1
+270,Portal Norte,Museo del Oro,1,19,1,baja,62,1,45,6.93,0
+271,Ricaurte,Alcalá,0,6,0,media,106,1,37,12.11,1
+272,Avenida 68,Héroes,4,10,0,media,49,0,15,10.36,1
+273,Las Aguas,Avenida Jiménez,2,8,1,baja,148,0,9,15.17,1
+274,Polo,Portal 80,4,22,0,baja,74,0,19,0.0,0
+275,Calle 100,Polo,4,17,1,media,136,0,16,19.67,1
+276,Portal Norte,Calle 26,4,13,0,baja,29,1,37,0.0,0
+277,Las Aguas,Polo,5,6,0,baja,90,0,32,0.0,0
+278,Héroes,Portal Norte,1,18,0,media,106,0,20,4.3,0
+279,Ricaurte,Las Aguas,5,16,0,media,31,0,16,13.01,1
+280,Avenida 68,Portal Norte,3,12,0,alta,85,1,35,19.35,1
+281,Quirigua,Ricaurte,4,13,1,baja,64,0,29,7.44,0
+282,Avenida Jiménez,Calle 72,5,14,1,media,60,0,22,7.79,0
+283,Avenida Jiménez,Quirigua,1,16,0,media,106,1,36,2.69,0
+284,Calle 26,Calle 100,3,22,0,alta,15,0,24,2.16,0
+285,Calle 26,Polo,4,9,0,alta,131,0,23,19.9,1
+286,Calle 100,Calle 72,6,17,0,baja,84,0,14,0.0,0
+287,Calle 100,Calle 26,1,12,0,alta,87,0,24,12.63,1
+288,Alcalá,Quirigua,3,16,0,media,110,1,35,10.89,1
+289,NQS Calle 75,Portal 80,2,11,1,baja,20,0,25,0.0,0
+290,Alcalá,Calle 26,5,6,0,baja,84,0,30,0.0,0
+291,Calle 100,NQS Calle 75,4,9,1,media,98,0,21,19.47,1
+292,Avenida 68,Alcalá,4,14,0,media,107,0,28,13.04,1
+293,Quirigua,Museo del Oro,3,5,0,media,72,1,40,11.71,1
+294,Avenida Jiménez,Portal Norte,5,7,0,alta,15,1,49,16.69,1
+295,Portal Norte,Las Aguas,5,11,1,baja,51,1,50,8.09,0
+296,Calle 26,Calle 100,4,14,0,media,18,0,24,8.74,0
+297,Alcalá,Avenida 68,4,13,1,baja,47,0,28,0.0,0
+298,Avenida Jiménez,Museo del Oro,1,6,0,alta,136,0,4,20.43,1
+299,Alcalá,Las Aguas,3,21,1,media,50,1,43,14.06,1
+300,Quirigua,Calle 100,3,8,1,alta,139,0,29,7.93,0
+301,Héroes,Ricaurte,3,15,0,baja,95,0,24,0.0,0
+302,Las Aguas,Avenida Jiménez,3,18,0,alta,73,0,9,18.12,1
+303,Avenida Jiménez,Quirigua,5,8,0,media,24,1,36,15.15,1
+304,NQS Calle 75,Héroes,5,8,1,media,26,0,14,10.81,1
+305,Avenida 68,Polo,3,22,1,media,37,0,6,6.03,0
+306,Héroes,Avenida Jiménez,5,18,1,baja,45,0,29,7.16,0
+307,Portal Norte,Calle 26,5,13,0,baja,69,1,37,0.0,0
+308,Calle 26,Quirigua,1,9,0,baja,111,1,36,7.28,0
+309,Avenida Jiménez,Héroes,3,12,1,baja,115,0,29,2.09,0
+310,Las Aguas,Calle 26,0,18,1,media,118,0,13,16.33,1
+311,Portal Norte,Polo,5,11,0,baja,70,0,29,0.0,0
+312,Portal Norte,Las Aguas,0,18,0,alta,110,1,50,22.53,1
+313,Calle 100,Portal 80,5,10,0,alta,131,1,35,14.12,1
+314,Calle 72,Portal 80,3,22,1,baja,98,0,32,7.1,0
+315,Héroes,Avenida 68,3,20,0,alta,84,0,15,11.96,1
+316,Calle 26,Polo,1,22,0,baja,82,0,23,4.32,0
+317,Polo,Las Aguas,6,22,0,alta,20,0,32,14.49,1
+318,Calle 100,Héroes,2,20,0,alta,50,0,7,14.49,1
+319,Alcalá,Avenida Jiménez,3,12,0,baja,35,1,42,4.47,0
+320,Las Aguas,Avenida Jiménez,2,12,0,media,23,0,9,1.09,0
+321,Museo del Oro,Alcalá,0,8,0,baja,67,1,38,11.15,1
+322,Ricaurte,Portal Norte,5,17,1,media,50,1,44,3.3,0
+323,Polo,Avenida Jiménez,4,17,0,baja,115,0,23,5.13,0
+324,Portal 80,Quirigua,4,13,1,alta,59,0,6,14.07,1
+325,Quirigua,Avenida 68,2,9,1,media,65,0,7,12.66,1
+326,Héroes,Calle 100,2,22,0,baja,76,0,7,0.0,0
+327,Calle 26,Portal 80,2,22,0,media,46,1,42,9.8,0
+328,Portal Norte,Avenida 68,5,18,0,media,67,1,35,11.2,1
+329,Calle 26,Polo,3,21,0,media,15,0,23,2.69,0
+330,Avenida Jiménez,Avenida 68,5,17,0,media,33,0,29,2.39,0
+331,Polo,Calle 26,5,12,0,baja,79,0,23,0.61,0
+332,Alcalá,Ricaurte,1,8,0,media,120,1,37,12.98,1
+333,Héroes,Alcalá,2,9,1,media,88,0,13,15.74,1
+334,Las Aguas,Ricaurte,1,22,0,media,74,0,16,2.15,0
+335,Avenida Jiménez,Ricaurte,3,14,0,media,62,0,7,4.23,0
+336,Ricaurte,Avenida Jiménez,3,11,0,baja,36,0,7,5.82,0
+337,Alcalá,Avenida 68,2,14,0,baja,32,0,28,2.78,0
+338,Ricaurte,Calle 100,2,9,0,alta,81,0,31,12.21,1
+339,NQS Calle 75,Avenida 68,5,22,0,media,83,0,12,12.38,1
+340,Quirigua,Héroes,6,15,0,baja,39,0,22,0.0,0
+341,Héroes,Polo,3,8,1,alta,119,0,9,23.9,1
+342,Portal Norte,Avenida 68,2,6,0,baja,73,1,35,0.0,0
+343,Quirigua,Calle 72,5,7,1,media,86,0,26,6.76,0
+344,Las Aguas,Calle 26,1,14,0,baja,59,0,13,1.5,0
+345,Calle 72,Calle 26,4,11,0,baja,83,0,10,7.05,0
+346,Las Aguas,Calle 26,6,7,0,baja,51,0,13,5.23,0
+347,Las Aguas,Ricaurte,0,13,0,baja,65,0,16,1.02,0
+348,Avenida 68,Ricaurte,6,20,0,media,67,0,22,2.28,0
+349,Quirigua,Las Aguas,0,5,1,alta,73,1,45,19.84,1
+350,Alcalá,Las Aguas,2,21,0,baja,33,1,43,2.89,0
+351,Portal 80,NQS Calle 75,1,8,0,alta,62,0,25,18.77,1
+352,NQS Calle 75,Calle 26,0,17,0,baja,102,0,17,11.32,1
+353,Ricaurte,Quirigua,1,18,0,media,68,0,29,10.42,1
+354,Museo del Oro,Héroes,4,10,0,alta,41,0,25,12.31,1
+355,Alcalá,Avenida Jiménez,1,11,1,media,15,1,42,9.77,0
+356,Portal Norte,Calle 26,0,22,0,baja,68,1,37,0.0,0
+357,Calle 100,Calle 26,0,8,0,media,104,0,24,15.78,1
+358,Calle 26,Museo del Oro,2,18,0,alta,172,0,8,24.42,1
+359,Avenida 68,NQS Calle 75,4,8,0,media,138,0,12,16.75,1
+360,Alcalá,Ricaurte,5,17,1,baja,50,1,37,3.09,0
+361,Calle 100,Polo,5,14,0,media,65,0,16,12.18,1
+362,Héroes,Calle 72,5,15,1,media,66,0,7,12.61,1
+363,Portal Norte,Polo,5,9,1,media,77,0,29,16.78,1
+364,Polo,Calle 72,1,18,0,baja,37,0,13,11.09,1
+365,Avenida Jiménez,Museo del Oro,6,17,1,baja,63,0,4,3.31,0
+366,Portal 80,Calle 26,6,8,1,media,90,1,42,19.96,1
+367,Calle 26,Portal 80,3,11,0,alta,59,1,42,9.74,0
+368,Las Aguas,Alcalá,3,12,0,media,63,1,43,8.52,0
+369,Portal Norte,Calle 72,3,9,1,media,151,0,27,25.28,1
+370,Las Aguas,Quirigua,2,13,0,media,109,1,45,15.02,1
+371,Las Aguas,Quirigua,5,6,1,baja,61,1,45,15.16,1
+372,Quirigua,Avenida Jiménez,5,21,1,media,66,1,36,11.43,1
+373,Alcalá,Portal Norte,6,17,1,media,46,0,7,2.5,0
+374,Museo del Oro,Avenida Jiménez,3,12,0,alta,86,0,4,3.96,0
+375,Museo del Oro,NQS Calle 75,5,13,1,baja,45,0,21,8.8,0
+376,Museo del Oro,Calle 72,5,16,0,media,39,0,18,0.0,0
+377,Avenida 68,Calle 26,6,14,0,baja,112,0,29,0.0,0
+378,Portal Norte,Alcalá,5,21,0,media,46,0,7,8.78,0
+379,Portal Norte,Portal 80,2,18,0,baja,107,1,48,13.13,1
+380,Avenida Jiménez,Las Aguas,6,21,0,baja,19,0,9,6.29,0
+381,Alcalá,Portal Norte,5,11,0,baja,15,0,7,0.0,0
+382,Avenida Jiménez,Polo,0,8,0,alta,121,0,23,12.31,1
+383,Museo del Oro,Calle 100,4,19,1,alta,127,0,32,25.83,1
+384,Polo,Héroes,0,20,0,alta,52,0,9,11.79,1
+385,Portal Norte,Héroes,6,12,1,baja,25,0,20,5.22,0
+386,Alcalá,Avenida 68,3,21,1,baja,104,0,28,11.02,1
+387,NQS Calle 75,Polo,3,21,0,alta,37,0,6,11.48,1
+388,Avenida Jiménez,Museo del Oro,4,16,0,baja,158,0,4,4.62,0
+389,Portal 80,Avenida Jiménez,2,11,0,media,90,1,42,15.07,1
+390,Portal Norte,Alcalá,3,7,0,alta,82,0,7,18.02,1
+391,Quirigua,Calle 26,1,14,0,alta,48,1,36,18.86,1
+392,Ricaurte,Héroes,1,9,0,baja,140,0,24,12.55,1
+393,Portal 80,Avenida 68,4,14,0,baja,116,0,13,4.93,0
+394,Museo del Oro,Avenida 68,0,11,0,media,108,1,33,12.04,1
+395,NQS Calle 75,Avenida Jiménez,5,17,1,alta,58,0,17,7.26,0
+396,Calle 72,Portal Norte,1,17,1,media,136,0,27,14.24,1
+397,Héroes,Avenida Jiménez,5,12,0,media,96,0,29,3.33,0
+398,Las Aguas,Polo,2,11,0,alta,77,0,32,10.36,1
+399,Las Aguas,Héroes,3,18,1,alta,51,0,30,21.14,1
+400,Ricaurte,Alcalá,6,10,0,media,76,1,37,5.7,0
+401,Las Aguas,Avenida 68,2,8,0,alta,105,1,38,23.76,1
+402,Calle 72,Portal Norte,6,15,0,media,78,0,27,0.0,0
+403,Alcalá,Calle 26,6,9,0,alta,62,0,30,13.57,1
+404,Avenida Jiménez,Avenida 68,3,9,1,alta,74,0,29,23.37,1
+405,Portal 80,Ricaurte,2,15,1,alta,107,1,35,20.74,1
+406,Portal Norte,Alcalá,5,8,0,media,86,0,7,0.0,0
+407,Alcalá,Héroes,1,21,0,baja,48,0,13,8.21,0
+408,Polo,Calle 72,2,21,1,media,35,0,13,9.39,0
+409,Museo del Oro,Avenida 68,2,15,0,media,53,1,33,0.0,0
+410,Héroes,Calle 26,3,9,0,alta,153,0,17,15.5,1
+411,NQS Calle 75,Portal Norte,1,20,0,baja,105,1,34,11.75,1
+412,Avenida Jiménez,Portal 80,1,8,0,alta,102,1,42,17.3,1
+413,Ricaurte,Calle 100,1,20,0,baja,58,0,31,4.95,0
+414,Avenida Jiménez,Portal Norte,3,17,0,alta,75,1,49,22.73,1
+415,Quirigua,Las Aguas,2,9,0,alta,72,1,45,6.6,0
+416,Avenida Jiménez,Alcalá,1,22,0,alta,73,1,42,8.49,0
+417,Las Aguas,Ricaurte,1,19,0,baja,61,0,16,2.06,0
+418,Ricaurte,Calle 26,2,7,0,baja,84,0,8,7.8,0
+419,Alcalá,Calle 72,4,9,1,media,150,0,20,20.0,1
+420,Ricaurte,Héroes,5,10,1,media,94,0,24,8.36,0
+421,Avenida Jiménez,Calle 100,5,8,1,baja,15,1,36,1.21,0
+422,Avenida 68,Héroes,6,15,0,alta,93,0,15,14.93,1
+423,Ricaurte,Las Aguas,5,16,1,baja,90,0,16,12.48,1
+424,Las Aguas,Portal Norte,4,6,0,alta,113,1,50,17.54,1
+425,Quirigua,Calle 100,1,5,0,media,67,0,29,6.77,0
+426,Las Aguas,Polo,0,13,1,media,103,0,32,4.03,0
+427,Ricaurte,Polo,4,17,0,media,159,0,16,7.56,0
+428,Las Aguas,Héroes,6,9,0,media,64,0,30,4.31,0
+429,Las Aguas,Polo,2,18,0,baja,123,0,32,3.26,0
+430,Calle 26,Quirigua,2,16,0,media,89,1,36,10.09,1
+431,Quirigua,Avenida Jiménez,2,17,1,media,107,1,36,21.55,1
+432,Calle 100,Alcalá,6,6,1,media,91,0,6,7.83,0
+433,Quirigua,Ricaurte,0,18,1,alta,49,0,29,27.13,1
+434,Portal Norte,Héroes,3,14,0,media,57,0,20,5.27,0
+435,Héroes,Calle 26,4,11,0,media,34,0,17,13.23,1
+436,Portal 80,Alcalá,4,11,1,baja,67,1,41,7.49,0
+437,Calle 72,Museo del Oro,2,12,0,media,41,0,18,3.55,0
+438,Ricaurte,Portal 80,5,8,0,baja,57,1,35,5.68,0
+439,Avenida 68,Las Aguas,5,12,0,media,39,1,38,8.01,0
+440,Avenida 68,Portal 80,3,21,1,baja,47,0,13,2.79,0
+441,Calle 26,Avenida 68,2,12,1,baja,21,0,29,9.87,0
+442,Calle 26,Las Aguas,3,13,1,baja,85,0,13,1.48,0
+443,Avenida 68,NQS Calle 75,6,7,0,media,139,0,12,5.36,0
+444,Quirigua,Calle 72,1,12,0,media,61,0,26,8.83,0
+445,Avenida Jiménez,Calle 26,3,22,0,alta,82,0,12,15.35,1
+446,Calle 72,Ricaurte,4,16,1,media,127,0,17,20.81,1
+447,Calle 26,Avenida Jiménez,1,9,1,alta,151,0,12,22.68,1
+448,Quirigua,Portal 80,4,7,1,media,122,0,6,11.87,1
+449,Calle 72,Héroes,3,17,1,media,105,0,7,17.37,1
+450,Portal 80,Museo del Oro,2,18,1,media,107,1,46,5.78,0
+451,Calle 100,Portal 80,6,19,1,baja,91,1,35,11.9,1
+452,Avenida Jiménez,Alcalá,6,16,1,media,69,1,42,10.05,1
+453,Las Aguas,Portal 80,4,11,1,baja,45,1,51,4.43,0
+454,Avenida Jiménez,NQS Calle 75,0,21,0,baja,39,0,17,5.39,0
+455,Calle 26,Portal 80,6,15,0,media,66,1,42,13.04,1
+456,Avenida Jiménez,Ricaurte,5,12,0,media,121,0,7,8.58,0
+457,Avenida Jiménez,NQS Calle 75,5,10,0,baja,34,0,17,5.88,0
+458,Avenida 68,Ricaurte,1,21,0,media,44,0,22,10.41,1
+459,Portal Norte,Museo del Oro,0,15,0,baja,91,1,45,9.73,0
+460,Héroes,NQS Calle 75,4,16,1,alta,146,0,14,20.79,1
+461,NQS Calle 75,Museo del Oro,2,6,0,media,100,0,21,11.27,1
+462,Avenida 68,Héroes,1,14,0,alta,29,0,15,15.09,1
+463,Calle 100,Héroes,2,12,0,media,80,0,7,6.67,0
+464,Calle 72,Polo,6,20,0,baja,74,0,13,0.0,0
+465,Calle 100,Calle 72,1,9,0,alta,103,0,14,20.67,1
+466,Quirigua,Museo del Oro,2,21,0,media,74,1,40,3.76,0
+467,Calle 26,NQS Calle 75,5,21,0,baja,59,0,17,2.75,0
+468,Calle 100,NQS Calle 75,3,20,0,baja,112,0,21,4.86,0
+469,Calle 100,Museo del Oro,0,12,0,baja,50,0,32,0.0,0
+470,NQS Calle 75,Calle 100,5,7,0,baja,102,0,21,6.5,0
+471,Polo,Las Aguas,0,20,0,media,96,0,32,6.24,0
+472,Calle 100,Portal Norte,0,9,0,alta,107,0,13,20.69,1
+473,Calle 100,Quirigua,5,13,0,alta,49,0,29,1.91,0
+474,Las Aguas,Calle 72,3,7,1,baja,98,0,23,10.06,1
+475,Ricaurte,Quirigua,0,8,0,alta,121,0,29,11.18,1
+476,Quirigua,Polo,1,12,0,baja,62,0,13,0.0,0
+477,NQS Calle 75,Museo del Oro,3,13,1,media,71,0,21,8.69,0
+478,NQS Calle 75,Museo del Oro,2,21,0,media,94,0,21,2.73,0
+479,Museo del Oro,Calle 100,4,7,0,media,89,0,32,6.49,0
+480,Polo,NQS Calle 75,5,9,0,alta,70,0,6,9.92,0
+481,Calle 72,Alcalá,4,10,0,baja,90,0,20,3.46,0
+482,Avenida Jiménez,Alcalá,4,6,0,media,103,1,42,3.55,0
+483,Calle 26,Calle 72,2,7,0,baja,88,0,10,2.5,0
+484,Héroes,Avenida Jiménez,6,18,0,baja,94,0,29,8.81,0
+485,Polo,Alcalá,0,6,1,alta,143,0,22,19.52,1
+486,Avenida Jiménez,Ricaurte,6,15,0,baja,88,0,7,7.16,0
+487,Alcalá,NQS Calle 75,4,14,1,media,40,0,27,11.71,1
+488,Ricaurte,Quirigua,5,21,0,baja,87,0,29,0.0,0
+489,Alcalá,Museo del Oro,3,14,0,baja,85,1,38,6.21,0
+490,Museo del Oro,NQS Calle 75,6,15,0,alta,43,0,21,13.35,1
+491,Las Aguas,Quirigua,0,12,1,baja,31,1,45,13.59,1
+492,Alcalá,Avenida Jiménez,5,22,0,baja,155,1,42,6.76,0
+493,Calle 26,Portal 80,5,10,0,media,118,1,42,11.28,1
+494,Calle 100,Portal 80,4,22,1,media,46,1,35,8.1,0
+495,Avenida 68,Calle 100,2,14,1,baja,81,0,22,9.02,0
+496,Calle 100,Avenida 68,2,17,0,media,85,0,22,4.89,0
+497,Avenida 68,Ricaurte,2,15,0,alta,88,0,22,3.92,0
+498,Calle 26,Las Aguas,1,12,0,baja,35,0,13,0.0,0
+499,Calle 26,Portal 80,1,15,1,media,43,1,42,10.24,1
+500,Portal Norte,Alcalá,1,6,1,alta,68,0,7,17.77,1
+501,Ricaurte,Quirigua,1,15,0,media,47,0,29,11.81,1
+502,Museo del Oro,Héroes,2,7,1,alta,118,0,25,22.77,1
+503,Ricaurte,Avenida 68,5,8,0,media,34,0,22,10.98,1
+504,Héroes,Museo del Oro,5,16,0,media,95,0,25,14.2,1
+505,Calle 72,Portal 80,6,13,1,alta,37,0,32,15.87,1
+506,Héroes,Quirigua,5,6,1,baja,51,0,22,13.24,1
+507,Avenida 68,Calle 26,5,21,0,media,87,0,29,11.31,1
+508,Quirigua,Avenida Jiménez,0,20,1,baja,72,1,36,9.68,0
+509,Polo,Portal 80,3,19,0,media,138,0,19,12.21,1
+510,Ricaurte,Museo del Oro,6,6,1,baja,45,0,11,13.69,1
+511,Calle 72,Avenida Jiménez,3,14,1,media,113,0,22,10.42,1
+512,Calle 72,Portal Norte,0,8,0,alta,79,0,27,19.72,1
+513,Portal 80,Portal Norte,6,12,1,baja,93,1,48,0.0,0
+514,Calle 26,Alcalá,3,15,0,media,48,0,30,12.5,1
+515,Calle 72,Avenida Jiménez,6,15,1,baja,34,0,22,4.95,0
+516,Calle 72,Museo del Oro,3,11,0,baja,83,0,18,4.13,0
+517,Calle 72,Las Aguas,4,12,0,media,93,0,23,11.88,1
+518,Alcalá,Avenida Jiménez,6,13,0,baja,34,1,42,0.93,0
+519,Quirigua,Ricaurte,0,12,1,media,90,0,29,10.75,1
+520,Calle 100,Ricaurte,6,20,1,baja,55,0,31,6.95,0
+521,Portal 80,Avenida 68,3,20,0,alta,44,0,13,10.18,1
+522,Calle 72,Las Aguas,3,20,1,media,66,0,23,9.16,0
+523,Alcalá,Las Aguas,4,10,0,media,87,1,43,16.39,1
+524,Calle 100,Calle 26,2,13,0,baja,70,0,24,4.22,0
+525,NQS Calle 75,Avenida 68,4,20,0,media,54,0,12,0.0,0
+526,Héroes,Portal Norte,0,18,0,media,108,0,20,10.37,1
+527,Ricaurte,Museo del Oro,5,9,1,baja,65,0,11,4.44,0
+528,Avenida Jiménez,Alcalá,5,17,1,alta,20,1,42,14.65,1
+529,Alcalá,Museo del Oro,1,5,0,alta,56,1,38,14.07,1
+530,Quirigua,Avenida 68,3,9,0,baja,116,0,7,6.27,0
+531,Portal 80,Avenida 68,2,16,0,alta,80,0,13,9.31,0
+532,Calle 26,Portal 80,2,13,0,media,15,1,42,5.18,0
+533,Quirigua,Avenida Jiménez,1,15,0,alta,27,1,36,16.35,1
+534,Héroes,Avenida Jiménez,4,8,0,media,102,0,29,0.0,0
+535,NQS Calle 75,Las Aguas,4,7,0,alta,107,0,26,20.72,1
+536,Quirigua,Portal 80,3,22,1,media,96,0,6,6.77,0
+537,Las Aguas,Polo,4,19,1,alta,127,0,32,14.19,1
+538,NQS Calle 75,Calle 100,6,13,0,media,80,0,21,3.25,0
+539,Portal 80,Ricaurte,4,14,1,baja,66,1,35,5.54,0
+540,Polo,Portal Norte,1,21,0,media,48,0,29,6.04,0
+541,Las Aguas,Alcalá,4,7,0,media,78,1,43,11.49,1
+542,Calle 100,NQS Calle 75,6,11,0,alta,22,0,21,5.27,0
+543,Las Aguas,NQS Calle 75,6,13,1,alta,107,0,26,22.48,1
+544,Calle 26,Quirigua,3,7,1,alta,64,1,36,22.88,1
+545,NQS Calle 75,Las Aguas,3,14,0,alta,91,0,26,17.31,1
+546,NQS Calle 75,Calle 26,6,19,0,alta,72,0,17,11.94,1
+547,Avenida Jiménez,Quirigua,6,10,1,baja,108,1,36,9.13,0
+548,Héroes,Polo,0,7,0,alta,96,0,9,21.57,1
+549,Calle 72,Quirigua,6,19,0,media,78,0,26,8.97,0
+550,Alcalá,Calle 72,5,9,1,baja,97,0,20,8.99,0
+551,Calle 100,Héroes,1,10,0,baja,43,0,7,1.52,0
+552,Las Aguas,Avenida 68,1,9,1,media,115,1,38,10.53,1
+553,NQS Calle 75,Las Aguas,6,21,0,baja,75,0,26,3.93,0
+554,Museo del Oro,Calle 26,4,14,1,media,40,0,8,11.09,1
+555,Calle 26,Museo del Oro,1,20,0,baja,113,0,8,8.66,0
+556,NQS Calle 75,Las Aguas,2,18,0,baja,135,0,26,0.0,0
+557,Calle 100,Portal Norte,4,14,1,media,40,0,13,13.78,1
+558,Calle 100,Polo,2,10,0,baja,115,0,16,7.33,0
+559,Quirigua,Calle 100,3,10,0,baja,75,0,29,1.37,0
+560,Museo del Oro,Avenida Jiménez,1,8,0,alta,120,0,4,10.15,1
+561,Héroes,Calle 100,2,8,0,media,164,0,7,8.85,0
+562,Portal 80,Avenida 68,2,5,0,alta,105,0,13,21.88,1
+563,Calle 26,Ricaurte,0,5,1,media,15,0,8,16.95,1
+564,Portal 80,Polo,2,15,0,media,67,0,19,9.91,0
+565,Calle 100,NQS Calle 75,5,6,0,media,42,0,21,3.3,0
+566,Ricaurte,Las Aguas,3,5,0,baja,90,0,16,8.11,0
+567,Alcalá,Las Aguas,4,7,0,media,77,1,43,15.34,1
+568,Calle 26,Avenida Jiménez,6,22,0,alta,101,0,12,16.0,1
+569,Calle 72,Portal Norte,4,21,0,media,26,0,27,4.92,0
+570,Héroes,Polo,5,19,0,baja,114,0,9,3.27,0
+571,Ricaurte,Las Aguas,3,21,0,baja,106,0,16,3.6,0
+572,Museo del Oro,Las Aguas,5,22,0,baja,83,0,5,3.44,0
+573,Las Aguas,Portal 80,0,6,1,alta,116,1,51,20.62,1
+574,Portal Norte,Polo,3,18,0,alta,70,0,29,6.0,0
+575,Calle 100,Héroes,0,10,1,alta,24,0,7,25.2,1
+576,Calle 26,Portal Norte,0,19,0,media,85,1,37,13.36,1
+577,Calle 26,NQS Calle 75,2,21,0,media,77,0,17,18.73,1
+578,Quirigua,Las Aguas,0,16,0,alta,64,1,45,21.87,1
+579,Quirigua,Calle 100,2,9,0,alta,102,0,29,11.66,1
+580,Las Aguas,NQS Calle 75,1,5,0,baja,59,0,26,4.53,0
+581,Avenida 68,NQS Calle 75,3,16,0,media,106,0,12,6.62,0
+582,Avenida 68,Polo,1,14,1,baja,73,0,6,5.93,0
+583,Ricaurte,Museo del Oro,6,19,1,media,71,0,11,13.33,1
+584,Calle 26,Las Aguas,2,22,1,media,150,0,13,13.03,1
+585,NQS Calle 75,Calle 72,3,14,0,media,50,0,7,0.0,0
+586,Alcalá,Portal Norte,4,16,0,alta,92,0,7,6.95,0
+587,Calle 26,Calle 100,4,12,1,media,59,0,24,14.17,1
+588,NQS Calle 75,Portal Norte,4,14,0,alta,59,1,34,6.81,0
+589,Museo del Oro,Polo,0,9,0,media,121,0,27,11.23,1
+590,Calle 100,Héroes,1,9,0,media,126,0,7,9.38,0
+591,Alcalá,Las Aguas,6,5,1,alta,37,1,43,19.68,1
+592,Alcalá,NQS Calle 75,4,7,0,media,75,0,27,15.27,1
+593,Portal 80,Avenida 68,4,22,1,alta,50,0,13,13.54,1
+594,Calle 72,Ricaurte,6,14,0,media,59,0,17,0.0,0
+595,Avenida 68,Portal Norte,2,21,1,media,58,1,35,13.28,1
+596,Calle 100,Portal Norte,4,22,0,baja,62,0,13,3.37,0
+597,Héroes,Avenida Jiménez,5,19,0,baja,52,0,29,0.0,0
+598,NQS Calle 75,Héroes,3,14,0,media,93,0,14,12.95,1
+599,Calle 100,Calle 72,1,12,0,media,71,0,14,7.08,0
+600,Las Aguas,Calle 26,6,20,1,alta,41,0,13,22.7,1
+601,Calle 100,Museo del Oro,0,19,0,media,62,0,32,8.45,0
+602,Polo,Avenida 68,3,15,1,baja,62,0,6,18.86,1
+603,Avenida 68,Portal 80,6,6,1,media,54,0,13,10.77,1
+604,Calle 26,Avenida Jiménez,0,18,0,media,115,0,12,5.09,0
+605,Museo del Oro,Ricaurte,0,17,0,alta,116,0,11,24.45,1
+606,Ricaurte,Alcalá,2,11,1,media,50,1,37,6.05,0
+607,Avenida 68,Calle 26,4,13,0,baja,25,0,29,3.14,0
+608,Avenida Jiménez,Ricaurte,1,17,1,media,81,0,7,13.46,1
+609,NQS Calle 75,Las Aguas,2,16,0,media,61,0,26,0.0,0
+610,Calle 100,Avenida 68,1,12,0,alta,118,0,22,11.12,1
+611,Las Aguas,Héroes,5,6,1,baja,16,0,30,17.88,1
+612,Polo,Calle 26,1,7,0,media,144,0,23,24.48,1
+613,Calle 26,Museo del Oro,0,8,1,baja,84,0,8,9.95,0
+614,Ricaurte,Héroes,6,8,1,media,84,0,24,11.13,1
+615,Portal 80,Héroes,2,6,1,media,72,0,28,16.83,1
+616,Polo,Ricaurte,6,9,0,media,100,0,16,9.74,0
+617,Las Aguas,Calle 72,5,11,0,baja,70,0,23,4.99,0
+618,Museo del Oro,Portal Norte,2,14,0,media,63,1,45,7.42,0
+619,NQS Calle 75,Quirigua,3,13,1,baja,94,0,19,0.0,0
+620,Calle 100,Héroes,4,8,0,media,143,0,7,18.94,1
+621,Calle 26,Avenida Jiménez,0,22,0,alta,33,0,12,8.45,0
+622,Calle 72,Héroes,0,8,0,media,155,0,7,10.02,1
+623,Portal Norte,Avenida Jiménez,2,12,0,baja,74,1,49,1.95,0
+624,NQS Calle 75,Héroes,4,12,1,media,31,0,14,12.46,1
+625,Polo,Calle 26,3,10,0,media,44,0,23,9.0,0
+626,Polo,Las Aguas,0,13,0,alta,27,0,32,12.99,1
+627,Calle 26,Avenida Jiménez,1,15,0,alta,55,0,12,13.67,1
+628,Museo del Oro,Héroes,2,13,0,baja,85,0,25,10.52,1
+629,Quirigua,Museo del Oro,2,14,0,media,65,1,40,8.46,0
+630,Ricaurte,Calle 26,4,20,0,baja,36,0,8,0.0,0
+631,Las Aguas,Portal 80,2,20,0,baja,82,1,51,6.49,0
+632,Calle 72,Museo del Oro,6,14,0,media,44,0,18,5.19,0
+633,Las Aguas,Avenida Jiménez,0,5,0,media,60,0,9,5.07,0
+634,Las Aguas,Alcalá,0,19,0,media,101,1,43,13.65,1
+635,Avenida 68,Polo,0,12,1,media,90,0,6,14.53,1
+636,Calle 72,Polo,0,5,0,baja,45,0,13,0.0,0
+637,NQS Calle 75,Las Aguas,3,10,0,media,15,0,26,5.11,0
+638,Ricaurte,Portal Norte,3,12,0,alta,40,1,44,0.55,0
+639,Calle 100,Calle 26,0,19,0,alta,106,0,24,14.31,1
+640,Las Aguas,Avenida Jiménez,0,18,0,media,90,0,9,12.98,1
+641,NQS Calle 75,Avenida 68,1,7,0,baja,51,0,12,6.66,0
+642,Alcalá,NQS Calle 75,1,21,0,baja,70,0,27,0.0,0
+643,Portal Norte,Avenida 68,0,8,1,alta,148,1,35,24.45,1
+644,Calle 100,Portal 80,0,17,0,media,79,1,35,7.35,0
+645,Héroes,Alcalá,3,7,1,alta,125,0,13,16.63,1
+646,Las Aguas,Calle 100,1,13,1,baja,55,1,37,6.34,0
+647,Las Aguas,Quirigua,6,15,0,baja,33,1,45,0.19,0
+648,Avenida Jiménez,Las Aguas,5,12,1,baja,60,0,9,22.34,1
+649,Museo del Oro,NQS Calle 75,6,19,0,media,124,0,21,8.46,0
+650,Portal 80,Héroes,0,10,1,media,39,0,28,7.31,0
+651,Ricaurte,Avenida Jiménez,0,14,1,baja,25,0,7,0.0,0
+652,Quirigua,Portal 80,6,15,0,baja,30,0,6,0.0,0
+653,Las Aguas,NQS Calle 75,3,12,0,media,42,0,26,1.03,0
+654,Avenida 68,Portal 80,0,20,0,alta,41,0,13,17.22,1
+655,Quirigua,Alcalá,0,11,1,alta,76,1,35,15.63,1
+656,Ricaurte,Museo del Oro,6,15,0,baja,82,0,11,0.0,0
+657,Polo,Museo del Oro,2,19,0,media,113,0,27,7.18,0
+658,Portal Norte,Calle 72,4,9,0,media,96,0,27,10.09,1
+659,Museo del Oro,Calle 72,5,11,0,media,81,0,18,5.75,0
+660,Quirigua,Portal 80,0,10,0,alta,79,0,6,19.8,1
+661,Polo,Calle 72,6,19,0,baja,44,0,13,3.44,0
+662,Calle 26,Las Aguas,5,5,0,alta,99,0,13,16.26,1
+663,Calle 26,Avenida 68,0,13,1,baja,71,0,29,5.74,0
+664,Portal 80,Museo del Oro,0,21,1,media,39,1,46,6.99,0
+665,Calle 26,Ricaurte,3,18,0,alta,85,0,8,21.58,1
+666,Portal Norte,Polo,0,15,0,media,41,0,29,10.93,1
+667,NQS Calle 75,Las Aguas,4,18,0,alta,137,0,26,15.75,1
+668,Calle 72,Calle 100,4,19,1,media,114,0,14,20.85,1
+669,Las Aguas,Calle 72,6,7,1,media,76,0,23,8.72,0
+670,Calle 100,Museo del Oro,3,22,0,baja,107,0,32,0.0,0
+671,Las Aguas,Quirigua,3,10,0,media,44,1,45,6.98,0
+672,Avenida Jiménez,Calle 100,4,9,0,media,142,1,36,14.43,1
+673,Calle 26,Avenida Jiménez,4,19,0,baja,90,0,12,10.18,1
+674,Portal 80,Quirigua,6,14,1,alta,72,0,6,25.75,1
+675,NQS Calle 75,Alcalá,1,18,1,alta,115,0,27,22.27,1
+676,Calle 26,Avenida Jiménez,3,17,0,media,75,0,12,23.03,1
+677,Museo del Oro,Calle 26,3,11,1,baja,51,0,8,10.76,1
+678,Avenida Jiménez,Portal Norte,5,19,1,media,29,1,49,19.42,1
+679,Calle 100,Calle 72,2,10,1,baja,65,0,14,4.65,0
+680,Museo del Oro,Calle 26,3,21,0,media,48,0,8,7.56,0
+681,Avenida 68,Portal Norte,4,22,0,media,30,1,35,7.86,0
+682,NQS Calle 75,Polo,0,10,0,media,54,0,6,3.66,0
+683,Avenida Jiménez,Ricaurte,6,8,1,media,15,0,7,14.88,1
+684,Avenida Jiménez,Avenida 68,1,21,0,baja,18,0,29,0.0,0
+685,Calle 72,Museo del Oro,4,9,0,media,100,0,18,7.86,0
+686,Polo,Portal 80,6,12,1,media,44,0,19,13.91,1
+687,Polo,Museo del Oro,6,14,0,baja,70,0,27,7.83,0
+688,Ricaurte,Portal 80,3,5,0,media,66,1,35,5.2,0
+689,Polo,NQS Calle 75,0,13,0,baja,111,0,6,3.07,0
+690,Ricaurte,Avenida 68,4,18,0,alta,53,0,22,21.05,1
+691,Calle 100,Calle 26,6,12,0,baja,102,0,24,4.75,0
+692,Calle 26,Ricaurte,5,21,0,media,22,0,8,2.5,0
+693,Portal 80,Calle 100,4,14,0,media,20,1,35,7.17,0
+694,Avenida 68,Polo,4,5,0,baja,122,0,6,8.2,0
+695,Alcalá,Avenida Jiménez,4,22,0,baja,15,1,42,2.88,0
+696,Héroes,Avenida 68,1,13,1,media,65,0,15,17.09,1
+697,Calle 100,Calle 26,6,18,0,baja,82,0,24,13.9,1
+698,Ricaurte,Polo,1,5,0,baja,76,0,16,1.29,0
+699,Avenida Jiménez,Alcalá,6,14,1,alta,55,1,42,29.1,1
+700,Museo del Oro,Héroes,1,20,0,baja,91,0,25,0.0,0
+701,NQS Calle 75,Polo,6,19,0,media,71,0,6,5.61,0
+702,Portal 80,Héroes,4,6,0,media,154,0,28,8.5,0
+703,Calle 100,Alcalá,0,8,0,media,74,0,6,9.96,0
+704,Quirigua,Héroes,6,11,0,media,49,0,22,0.0,0
+705,Quirigua,Portal Norte,5,8,0,alta,87,1,42,8.94,0
+706,Polo,Avenida 68,2,19,1,baja,142,0,6,8.73,0
+707,Las Aguas,NQS Calle 75,4,8,0,alta,51,0,26,9.2,0
+708,Las Aguas,Quirigua,1,8,1,media,68,1,45,13.48,1
+709,NQS Calle 75,Ricaurte,5,5,0,baja,118,0,10,0.0,0
+710,Avenida 68,Calle 26,3,5,1,baja,31,0,29,9.44,0
+711,Avenida Jiménez,Calle 100,5,10,0,media,65,1,36,0.0,0
+712,Héroes,Portal 80,6,12,1,media,44,0,28,7.3,0
+713,Quirigua,Portal 80,1,13,0,baja,88,0,6,0.0,0
+714,Avenida 68,Calle 72,1,17,1,media,113,0,19,14.23,1
+715,Alcalá,NQS Calle 75,0,7,1,baja,117,0,27,10.71,1
+716,Avenida 68,Calle 72,6,18,1,baja,78,0,19,11.14,1
+717,Ricaurte,Polo,5,13,0,alta,54,0,16,15.33,1
+718,Héroes,Calle 100,3,8,0,alta,119,0,7,23.77,1
+719,Polo,Calle 72,1,11,1,baja,72,0,13,4.43,0
+720,Ricaurte,Avenida 68,5,13,1,media,54,0,22,12.08,1
+721,Alcalá,Avenida Jiménez,2,11,0,baja,81,1,42,2.86,0
+722,Portal 80,Museo del Oro,4,22,1,baja,52,1,46,8.0,0
+723,Alcalá,NQS Calle 75,1,12,0,baja,15,0,27,0.0,0
+724,Calle 26,Calle 72,4,18,1,baja,106,0,10,14.3,1
+725,Calle 100,Alcalá,2,19,1,baja,72,0,6,0.0,0
+726,Calle 26,Calle 72,0,21,1,media,29,0,10,0.0,0
+727,Quirigua,Portal 80,3,14,0,baja,91,0,6,2.18,0
+728,Calle 72,Portal Norte,6,13,0,media,70,0,27,5.05,0
+729,Avenida 68,Museo del Oro,3,8,0,media,101,1,33,7.39,0
+730,Ricaurte,NQS Calle 75,0,19,0,baja,93,0,10,7.78,0
+731,Las Aguas,Calle 26,6,22,0,alta,120,0,13,10.36,1
+732,Portal Norte,Polo,0,11,0,media,69,0,29,7.54,0
+733,Quirigua,Ricaurte,1,10,1,media,113,0,29,13.39,1
+734,Museo del Oro,Avenida Jiménez,1,7,1,media,65,0,4,5.57,0
+735,Avenida 68,Héroes,3,15,0,media,42,0,15,5.39,0
+736,Héroes,Calle 72,2,16,1,media,104,0,7,18.37,1
+737,Museo del Oro,Portal Norte,3,17,0,alta,116,1,45,16.5,1
+738,Portal Norte,Calle 100,2,22,0,alta,98,0,13,8.58,0
+739,Alcalá,Polo,1,18,0,baja,108,0,22,0.0,0
+740,Portal Norte,Calle 26,6,5,0,baja,98,1,37,2.8,0
+741,Alcalá,Calle 26,0,7,1,alta,171,0,30,13.74,1
+742,NQS Calle 75,Avenida 68,0,10,1,alta,89,0,12,16.43,1
+743,Museo del Oro,Alcalá,5,10,0,baja,72,1,38,6.6,0
+744,Quirigua,Las Aguas,2,15,1,media,72,1,45,14.44,1
+745,Las Aguas,Calle 100,1,17,0,media,74,1,37,7.44,0
+746,Calle 26,Museo del Oro,2,20,1,media,101,0,8,13.57,1
+747,Portal Norte,NQS Calle 75,5,20,0,baja,15,1,34,1.28,0
+748,Las Aguas,Avenida 68,1,14,0,media,25,1,38,7.14,0
+749,Museo del Oro,Quirigua,4,19,1,baja,106,1,40,4.41,0
+750,Héroes,Ricaurte,6,11,1,media,15,0,24,0.0,0
+751,Héroes,Calle 100,6,11,1,media,90,0,7,8.98,0
+752,Avenida 68,Quirigua,2,22,1,baja,64,0,7,10.4,1
+753,Avenida Jiménez,Calle 72,4,8,0,media,102,0,22,10.64,1
+754,Héroes,NQS Calle 75,1,9,0,baja,33,0,14,13.08,1
+755,Quirigua,NQS Calle 75,2,8,1,alta,148,0,19,20.11,1
+756,Portal Norte,Museo del Oro,4,5,0,media,103,1,45,0.22,0
+757,Calle 100,Portal 80,6,9,1,baja,42,1,35,0.0,0
+758,Avenida 68,Quirigua,5,17,1,baja,34,0,7,0.0,0
+759,Calle 100,Avenida Jiménez,0,5,0,baja,42,1,36,3.07,0
+760,Portal Norte,Calle 72,2,8,0,media,96,0,27,15.86,1
+761,Las Aguas,Calle 100,2,19,0,media,121,1,37,16.02,1
+762,Calle 100,Portal Norte,2,8,0,media,94,0,13,20.01,1
+763,Alcalá,Héroes,1,20,0,media,33,0,13,3.8,0
+764,Ricaurte,NQS Calle 75,2,22,0,baja,48,0,10,2.69,0
+765,Museo del Oro,Avenida Jiménez,4,5,0,media,112,0,4,7.17,0
+766,Calle 100,Héroes,3,16,1,alta,78,0,7,14.4,1
+767,Portal 80,Las Aguas,3,13,0,alta,15,1,51,13.56,1
+768,Museo del Oro,Las Aguas,4,10,0,media,88,0,5,1.95,0
+769,Alcalá,Las Aguas,5,5,1,media,32,1,43,17.72,1
+770,Portal 80,Calle 72,1,18,0,alta,133,0,32,16.24,1
+771,Avenida Jiménez,Calle 26,2,12,0,baja,100,0,12,4.47,0
+772,Calle 100,NQS Calle 75,1,19,0,media,155,0,21,16.05,1
+773,Calle 26,Las Aguas,4,14,0,baja,36,0,13,3.21,0
+774,Quirigua,Las Aguas,1,12,0,media,121,1,45,17.02,1
+775,Calle 26,Calle 72,2,14,0,media,62,0,10,0.0,0
+776,NQS Calle 75,Calle 26,3,12,1,baja,83,0,17,2.05,0
+777,Museo del Oro,Calle 72,2,12,0,baja,68,0,18,0.0,0
+778,Alcalá,Portal 80,2,19,0,alta,61,1,41,20.39,1
+779,Ricaurte,Avenida 68,0,15,0,alta,98,0,22,9.56,0
+780,Portal Norte,NQS Calle 75,0,17,0,alta,60,1,34,17.53,1
+781,Portal 80,Calle 26,4,14,1,media,63,1,42,9.25,0
+782,Avenida 68,Portal 80,6,5,0,media,88,0,13,6.95,0
+783,NQS Calle 75,Ricaurte,0,10,0,media,72,0,10,0.0,0
+784,Avenida 68,Héroes,6,19,0,baja,88,0,15,0.0,0
+785,Las Aguas,Calle 26,6,20,1,baja,36,0,13,3.38,0
+786,Las Aguas,Polo,3,5,0,alta,52,0,32,6.77,0
+787,Avenida 68,Quirigua,4,13,1,media,15,0,7,15.8,1
+788,NQS Calle 75,Portal Norte,0,6,1,media,59,1,34,17.83,1
+789,Avenida 68,Calle 26,3,22,1,baja,76,0,29,0.0,0
+790,Las Aguas,Quirigua,5,10,1,baja,33,1,45,7.5,0
+791,NQS Calle 75,Portal Norte,5,5,1,baja,65,1,34,7.23,0
+792,Avenida Jiménez,Ricaurte,4,13,0,baja,33,0,7,5.17,0
+793,Portal Norte,Avenida 68,5,5,0,media,91,1,35,5.14,0
+794,Portal 80,Las Aguas,4,7,0,alta,95,1,51,22.96,1
+795,Portal 80,Polo,6,14,1,baja,35,0,19,2.88,0
+796,NQS Calle 75,Calle 100,0,22,0,baja,35,0,21,0.0,0
+797,Calle 100,Portal Norte,5,22,0,media,64,0,13,8.38,0
+798,Calle 72,Portal Norte,0,6,1,media,73,0,27,8.97,0
+799,Héroes,Las Aguas,6,12,1,baja,91,0,30,5.28,0
+800,Avenida 68,Alcalá,2,8,0,alta,104,0,28,19.86,1
+801,Calle 72,Avenida 68,4,12,1,baja,84,0,19,7.3,0
+802,Ricaurte,Las Aguas,4,20,0,baja,109,0,16,5.83,0
+803,Avenida 68,Las Aguas,2,6,0,alta,104,1,38,10.76,1
+804,Calle 72,Calle 100,2,19,1,alta,86,0,14,21.36,1
+805,Portal Norte,Quirigua,1,11,0,alta,68,1,42,20.67,1
+806,Alcalá,Las Aguas,6,16,0,alta,62,1,43,13.3,1
+807,Portal Norte,Museo del Oro,5,17,0,alta,46,1,45,2.95,0
+808,Ricaurte,Avenida Jiménez,1,22,1,media,37,0,7,6.87,0
+809,Las Aguas,NQS Calle 75,4,10,0,media,62,0,26,4.09,0
+810,Héroes,Calle 26,1,16,1,baja,145,0,17,4.35,0
+811,Polo,Ricaurte,1,11,0,alta,76,0,16,6.38,0
+812,Ricaurte,Alcalá,2,11,1,baja,68,1,37,2.35,0
+813,Avenida 68,Calle 72,0,5,0,baja,93,0,19,2.96,0
+814,Portal Norte,Ricaurte,0,11,1,baja,50,1,44,3.0,0
+815,Héroes,Polo,4,11,0,baja,53,0,9,0.0,0
+816,Polo,Calle 26,4,10,0,alta,81,0,23,8.55,0
+817,NQS Calle 75,Alcalá,4,20,1,baja,15,0,27,12.58,1
+818,Museo del Oro,Avenida 68,1,18,0,alta,95,1,33,18.46,1
+819,Quirigua,Polo,4,21,0,baja,46,0,13,0.29,0
+820,Alcalá,Museo del Oro,0,20,0,alta,90,1,38,10.53,1
+821,Portal 80,Calle 72,0,19,1,alta,97,0,32,25.16,1
+822,Calle 26,Avenida 68,4,14,1,media,116,0,29,20.18,1
+823,Avenida Jiménez,Calle 100,6,17,1,baja,72,1,36,9.86,0
+824,Avenida Jiménez,Polo,3,12,0,media,61,0,23,0.0,0
+825,Héroes,Alcalá,4,12,0,baja,46,0,13,4.27,0
+826,Calle 72,Las Aguas,1,9,0,baja,90,0,23,14.6,1
+827,Calle 72,Las Aguas,5,7,0,baja,76,0,23,0.0,0
+828,Museo del Oro,Calle 100,5,17,0,baja,38,0,32,3.4,0
+829,Alcalá,Calle 72,6,11,0,baja,83,0,20,3.95,0
+830,Héroes,Quirigua,5,10,0,media,110,0,22,16.85,1
+831,NQS Calle 75,Portal 80,2,12,1,alta,33,0,25,18.41,1
+832,Portal 80,Polo,0,6,0,alta,143,0,19,8.95,0
+833,Calle 26,Héroes,2,19,0,media,104,0,17,18.16,1
+834,Calle 26,Las Aguas,1,21,0,media,76,0,13,7.91,0
+835,Avenida Jiménez,Héroes,4,6,1,baja,130,0,29,13.53,1
+836,NQS Calle 75,Calle 26,5,7,1,media,15,0,17,10.02,1
+837,NQS Calle 75,Alcalá,5,22,0,baja,48,0,27,3.11,0
+838,Avenida Jiménez,Las Aguas,6,16,1,baja,91,0,9,0.0,0
+839,Quirigua,Alcalá,5,21,1,baja,122,1,35,8.6,0
+840,Portal Norte,Quirigua,1,20,0,alta,65,1,42,21.61,1
+841,Ricaurte,Calle 26,3,5,1,media,91,0,8,11.14,1
+842,Calle 100,Calle 72,2,14,1,baja,94,0,14,12.87,1
+843,Héroes,Avenida 68,0,14,0,baja,27,0,15,0.2,0
+844,Las Aguas,Héroes,1,12,0,media,16,0,30,2.26,0
+845,Alcalá,Calle 26,6,21,1,alta,100,0,30,9.18,0
+846,Calle 26,Las Aguas,3,19,0,alta,104,0,13,16.91,1
+847,NQS Calle 75,Calle 100,5,11,0,media,88,0,21,13.04,1
+848,Alcalá,Ricaurte,2,15,0,media,83,1,37,12.55,1
+849,Portal Norte,Calle 26,2,6,1,alta,102,1,37,25.02,1
+850,Museo del Oro,Calle 26,4,11,1,alta,133,0,8,11.99,1
+851,Calle 100,Avenida Jiménez,5,21,0,baja,47,1,36,2.58,0
+852,Alcalá,Calle 100,0,19,0,alta,125,0,6,16.65,1
+853,Avenida 68,Ricaurte,1,17,0,alta,108,0,22,15.22,1
+854,Portal 80,Ricaurte,5,18,0,media,82,1,35,0.0,0
+855,NQS Calle 75,Quirigua,4,12,0,baja,33,0,19,0.87,0
+856,Portal 80,Polo,2,5,0,media,76,0,19,10.54,1
+857,Quirigua,Calle 26,3,21,0,baja,33,1,36,0.0,0
+858,Las Aguas,Calle 26,0,15,0,baja,49,0,13,1.51,0
+859,Calle 100,Portal Norte,0,12,0,baja,35,0,13,0.0,0
+860,Portal 80,Museo del Oro,4,7,1,alta,127,1,46,24.94,1
+861,Avenida 68,Alcalá,1,10,1,media,15,0,28,5.37,0
+862,Calle 72,Héroes,1,14,0,baja,28,0,7,2.15,0
+863,Avenida 68,Portal 80,0,19,0,media,57,0,13,5.56,0
+864,Ricaurte,Calle 72,1,10,0,media,89,0,17,2.11,0
+865,Calle 72,Calle 26,4,8,0,baja,61,0,10,6.16,0
+866,Las Aguas,Portal Norte,3,10,1,baja,83,1,50,7.87,0
+867,Quirigua,Museo del Oro,4,16,0,alta,120,1,40,12.5,1
+868,Portal 80,Calle 100,6,16,1,media,63,1,35,19.85,1
+869,Portal 80,Quirigua,6,11,0,media,60,0,6,8.5,0
+870,NQS Calle 75,Avenida Jiménez,5,22,0,media,79,0,17,3.47,0
+871,Portal Norte,Las Aguas,0,18,1,alta,64,1,50,16.49,1
+872,Calle 26,Calle 72,0,5,1,media,70,0,10,14.43,1
+873,Quirigua,Portal 80,5,20,0,media,77,0,6,3.65,0
+874,Alcalá,Ricaurte,0,16,1,alta,149,1,37,19.34,1
+875,Quirigua,Avenida 68,2,18,1,alta,74,0,7,18.64,1
+876,Alcalá,Portal 80,2,22,0,baja,74,1,41,2.13,0
+877,Avenida 68,Polo,5,21,0,media,83,0,6,8.1,0
+878,Ricaurte,Avenida Jiménez,5,9,0,media,71,0,7,8.08,0
+879,Avenida 68,Las Aguas,6,8,0,alta,53,1,38,12.47,1
+880,Quirigua,Calle 26,5,10,1,media,70,1,36,15.03,1
+881,Calle 100,Héroes,4,5,0,media,94,0,7,0.0,0
+882,Polo,Avenida 68,2,21,0,baja,15,0,6,5.81,0
+883,Avenida Jiménez,Quirigua,6,9,1,baja,82,1,36,5.79,0
+884,Las Aguas,Calle 72,0,20,0,alta,15,0,23,4.34,0
+885,Calle 100,Las Aguas,5,18,0,media,88,1,37,11.13,1
+886,Portal Norte,Avenida 68,0,11,1,media,65,1,35,12.64,1
+887,Museo del Oro,Quirigua,3,16,0,alta,101,1,40,18.7,1
+888,Calle 72,NQS Calle 75,5,11,0,alta,76,0,7,11.52,1
+889,Portal 80,Las Aguas,4,6,0,media,110,1,51,16.5,1
+890,Héroes,NQS Calle 75,2,11,0,media,35,0,14,0.0,0
+891,Avenida Jiménez,Avenida 68,3,11,0,baja,54,0,29,0.43,0
+892,Avenida Jiménez,Calle 72,2,20,0,media,53,0,22,3.16,0
+893,Portal Norte,Quirigua,6,14,1,baja,35,1,42,8.54,0
+894,Héroes,NQS Calle 75,3,7,0,alta,130,0,14,2.32,0
+895,Quirigua,Portal 80,5,22,1,baja,51,0,6,10.68,1
+896,Portal Norte,Ricaurte,3,16,0,media,180,1,44,17.22,1
+897,Calle 26,NQS Calle 75,6,18,1,alta,15,0,17,16.06,1
+898,Calle 100,NQS Calle 75,4,15,1,baja,78,0,21,9.33,0
+899,Avenida 68,Las Aguas,3,15,0,baja,84,1,38,6.02,0
+900,Avenida Jiménez,Las Aguas,6,17,0,baja,61,0,9,3.23,0
+901,Polo,Portal Norte,0,6,0,media,78,0,29,8.1,0
+902,Quirigua,Polo,0,10,0,media,47,0,13,15.19,1
+903,Las Aguas,Alcalá,5,7,0,alta,69,1,43,18.85,1
+904,Museo del Oro,Portal 80,0,18,0,baja,113,1,46,8.57,0
+905,Museo del Oro,Calle 100,4,15,0,alta,29,0,32,9.29,0
+906,Polo,Portal 80,5,7,1,media,43,0,19,17.04,1
+907,Polo,Portal Norte,1,20,0,baja,76,0,29,12.69,1
+908,Alcalá,Calle 100,1,5,0,media,23,0,6,9.17,0
+909,Museo del Oro,Ricaurte,2,7,1,media,87,0,11,8.77,0
+910,Las Aguas,Portal 80,4,18,0,media,127,1,51,11.46,1
+911,Héroes,Las Aguas,5,16,1,media,25,0,30,11.34,1
+912,Avenida 68,Las Aguas,3,22,0,media,140,1,38,9.51,0
+913,Calle 26,Avenida 68,4,16,0,baja,98,0,29,0.0,0
+914,Portal 80,Avenida Jiménez,1,17,0,media,86,1,42,9.47,0
+915,Las Aguas,Portal Norte,1,14,0,media,108,1,50,12.41,1
+916,Héroes,Portal 80,6,14,0,baja,21,0,28,0.0,0
+917,Héroes,Quirigua,0,15,0,media,100,0,22,13.38,1
+918,Las Aguas,Calle 72,0,6,0,baja,85,0,23,0.0,0
+919,Museo del Oro,NQS Calle 75,2,20,0,media,138,0,21,10.71,1
+920,Polo,Avenida Jiménez,0,14,1,baja,45,0,23,12.16,1
+921,Ricaurte,NQS Calle 75,3,22,1,alta,88,0,10,24.02,1
+922,Portal 80,Portal Norte,0,18,0,baja,128,1,48,17.13,1
+923,Avenida 68,Calle 100,6,5,0,alta,82,0,22,20.05,1
+924,Portal Norte,Quirigua,3,12,1,media,60,1,42,12.61,1
+925,Avenida 68,Museo del Oro,3,9,0,media,145,1,33,21.99,1
+926,Calle 100,Las Aguas,0,11,1,media,74,1,37,12.15,1
+927,Polo,NQS Calle 75,1,12,0,baja,146,0,6,0.0,0
+928,Portal 80,Avenida Jiménez,2,5,1,alta,82,1,42,18.7,1
+929,Avenida Jiménez,Alcalá,0,19,0,media,69,1,42,4.77,0
+930,Avenida 68,Las Aguas,0,8,0,baja,59,1,38,8.77,0
+931,Ricaurte,Las Aguas,5,9,0,baja,96,0,16,18.15,1
+932,Calle 26,Avenida 68,6,8,1,baja,77,0,29,5.25,0
+933,Calle 72,Avenida Jiménez,5,14,0,alta,52,0,22,4.86,0
+934,Avenida Jiménez,Calle 100,0,5,0,media,41,1,36,7.04,0
+935,Calle 100,Héroes,3,22,0,baja,63,0,7,7.59,0
+936,Héroes,Calle 72,0,9,0,alta,61,0,7,10.32,1
+937,Calle 100,Calle 26,6,9,0,baja,82,0,24,1.28,0
+938,Alcalá,Calle 26,1,10,0,baja,92,0,30,3.93,0
+939,Avenida Jiménez,Portal Norte,4,13,1,baja,71,1,49,0.94,0
+940,Avenida Jiménez,Polo,5,12,1,alta,15,0,23,18.63,1
+941,Polo,Calle 26,6,11,0,baja,86,0,23,5.94,0
+942,Calle 26,Calle 100,6,10,0,media,19,0,24,11.24,1
+943,Calle 100,Quirigua,4,16,0,media,122,0,29,5.23,0
+944,Calle 72,Museo del Oro,2,15,0,media,15,0,18,7.69,0
+945,Museo del Oro,Calle 72,6,11,1,media,55,0,18,13.03,1
+946,Polo,Héroes,5,6,0,baja,24,0,9,0.0,0
+947,Portal Norte,Alcalá,6,7,0,baja,60,0,7,0.0,0
+948,NQS Calle 75,Avenida Jiménez,3,22,0,media,84,0,17,3.97,0
+949,Polo,Portal 80,0,12,1,alta,69,0,19,18.34,1
+950,Quirigua,Calle 26,1,9,0,alta,69,1,36,10.92,1
+951,Calle 72,Héroes,1,8,1,media,26,0,7,22.69,1
+952,Avenida Jiménez,Las Aguas,3,9,0,alta,37,0,9,15.7,1
+953,Calle 100,Portal 80,0,11,0,media,119,1,35,6.78,0
+954,Avenida 68,Ricaurte,1,5,1,media,78,0,22,15.56,1
+955,Calle 100,Ricaurte,2,22,0,alta,43,0,31,9.07,0
+956,Calle 26,Museo del Oro,6,10,0,media,138,0,8,15.89,1
+957,Calle 100,NQS Calle 75,3,20,1,media,78,0,21,17.63,1
+958,Avenida Jiménez,Avenida 68,5,7,1,baja,124,0,29,13.87,1
+959,Museo del Oro,Ricaurte,0,5,0,baja,79,0,11,7.81,0
+960,Alcalá,Calle 72,1,17,0,baja,59,0,20,7.69,0
+961,Las Aguas,Polo,1,22,0,media,115,0,32,10.38,1
+962,Calle 26,Ricaurte,0,16,0,alta,88,0,8,11.47,1
+963,Héroes,Ricaurte,6,8,0,baja,40,0,24,0.0,0
+964,Héroes,Avenida 68,5,13,1,media,54,0,15,5.41,0
+965,Alcalá,Ricaurte,0,7,0,media,152,1,37,17.31,1
+966,NQS Calle 75,Ricaurte,1,22,0,alta,104,0,10,4.25,0
+967,Calle 72,Avenida Jiménez,5,20,0,baja,75,0,22,0.0,0
+968,Museo del Oro,Calle 26,3,13,0,baja,90,0,8,0.0,0
+969,Héroes,Avenida Jiménez,3,17,0,alta,155,0,29,18.02,1
+970,Portal Norte,Quirigua,6,22,0,media,80,1,42,6.8,0
+971,Quirigua,Museo del Oro,2,18,1,media,74,1,40,10.93,1
+972,Héroes,Avenida 68,3,20,0,media,59,0,15,5.67,0
+973,Quirigua,Ricaurte,4,11,1,media,46,0,29,16.44,1
+974,Héroes,Calle 26,1,20,1,baja,64,0,17,2.73,0
+975,Portal 80,Héroes,0,17,0,alta,126,0,28,17.48,1
+976,Las Aguas,Portal Norte,0,7,0,media,100,1,50,11.85,1
+977,Calle 26,Quirigua,2,7,0,alta,98,1,36,10.61,1
+978,Museo del Oro,Ricaurte,1,20,1,baja,50,0,11,11.69,1
+979,Avenida 68,Polo,0,22,0,baja,72,0,6,0.02,0
+980,Las Aguas,Avenida Jiménez,6,13,0,baja,92,0,9,0.0,0
+981,Avenida 68,Quirigua,0,17,0,alta,94,0,7,11.95,1
+982,Quirigua,Calle 26,0,10,0,media,62,1,36,6.48,0
+983,Héroes,Museo del Oro,4,6,0,media,100,0,25,13.82,1
+984,Portal Norte,Quirigua,4,9,0,alta,180,1,42,24.94,1
+985,Calle 100,Portal 80,1,7,0,alta,106,1,35,13.27,1
+986,Alcalá,NQS Calle 75,3,21,1,media,30,0,27,1.6,0
+987,Avenida 68,Polo,0,14,1,media,43,0,6,9.07,0
+988,NQS Calle 75,Alcalá,5,12,1,media,127,0,27,5.25,0
+989,Héroes,Portal 80,5,15,0,baja,67,0,28,4.35,0
+990,Las Aguas,Quirigua,2,12,0,media,37,1,45,12.3,1
+991,Alcalá,Ricaurte,6,20,0,baja,141,1,37,6.34,0
+992,Calle 100,NQS Calle 75,5,10,1,alta,69,0,21,14.79,1
+993,Las Aguas,Calle 100,1,11,0,baja,102,1,37,4.73,0
+994,Museo del Oro,Quirigua,0,8,0,baja,74,1,40,11.32,1
+995,Portal 80,Polo,5,7,0,baja,40,0,19,11.48,1
+996,Avenida Jiménez,Quirigua,1,18,0,alta,126,1,36,24.11,1
+997,Calle 100,Portal Norte,1,11,0,baja,66,0,13,0.0,0
+998,Calle 26,Quirigua,6,12,0,baja,113,1,36,8.23,0
+999,Héroes,Avenida 68,0,15,0,alta,15,0,15,14.76,1
+1000,Las Aguas,Polo,1,17,0,baja,125,0,32,1.75,0
+1001,Calle 26,Quirigua,2,20,0,baja,77,1,36,2.73,0
+1002,Calle 100,Héroes,1,17,0,media,96,0,7,15.29,1
+1003,Avenida 68,Ricaurte,4,21,0,media,65,0,22,0.0,0
+1004,Héroes,Portal 80,4,10,0,media,31,0,28,3.09,0
+1005,NQS Calle 75,Calle 100,6,12,0,alta,17,0,21,6.71,0
+1006,Polo,NQS Calle 75,1,9,0,media,102,0,6,13.1,1
+1007,Portal Norte,Portal 80,4,14,0,media,30,1,48,13.63,1
+1008,Quirigua,Calle 100,0,12,0,baja,111,0,29,5.52,0
+1009,Calle 72,Avenida Jiménez,0,18,0,media,122,0,22,12.32,1
+1010,Avenida 68,Las Aguas,1,12,0,baja,113,1,38,5.22,0
+1011,Héroes,Calle 26,6,20,1,media,74,0,17,10.3,1
+1012,Alcalá,Calle 100,0,16,0,alta,131,0,6,23.45,1
+1013,Calle 72,Polo,4,17,0,media,124,0,13,12.18,1
+1014,Las Aguas,Alcalá,4,21,0,baja,69,1,43,0.0,0
+1015,Museo del Oro,Calle 100,5,11,1,baja,57,0,32,5.14,0
+1016,Avenida Jiménez,Museo del Oro,4,18,0,alta,87,0,4,14.26,1
+1017,Calle 72,Portal Norte,5,15,0,media,32,0,27,5.98,0
+1018,Calle 26,Quirigua,5,19,1,media,78,1,36,22.73,1
+1019,Avenida 68,Avenida Jiménez,0,20,0,media,94,0,29,4.68,0
+1020,Alcalá,Calle 72,3,11,0,baja,44,0,20,3.54,0
+1021,Quirigua,Avenida 68,0,15,1,baja,77,0,7,6.9,0
+1022,Portal 80,Calle 72,3,13,0,baja,71,0,32,7.05,0
+1023,Héroes,Calle 72,5,10,1,media,55,0,7,15.76,1
+1024,Calle 26,Ricaurte,6,13,1,media,30,0,8,9.12,0
+1025,Héroes,Las Aguas,3,15,1,alta,51,0,30,15.95,1
+1026,Avenida Jiménez,Alcalá,5,11,0,alta,65,1,42,7.85,0
+1027,Calle 72,Portal 80,2,11,1,media,57,0,32,8.5,0
+1028,Calle 100,Calle 72,5,7,0,media,51,0,14,12.01,1
+1029,Portal 80,Avenida Jiménez,4,6,1,alta,82,1,42,26.49,1
+1030,Quirigua,Calle 26,2,7,1,baja,121,1,36,4.26,0
+1031,NQS Calle 75,Calle 72,5,14,0,baja,77,0,7,0.77,0
+1032,Héroes,Museo del Oro,3,13,1,media,66,0,25,12.39,1
+1033,Portal Norte,Calle 100,1,5,0,media,57,0,13,5.24,0
+1034,Museo del Oro,Alcalá,3,11,0,baja,84,1,38,4.59,0
+1035,Portal Norte,Héroes,0,22,0,baja,46,0,20,0.0,0
+1036,Las Aguas,Ricaurte,2,10,0,media,82,0,16,6.8,0
+1037,Las Aguas,Avenida 68,4,13,0,alta,107,1,38,16.79,1
+1038,Polo,NQS Calle 75,4,7,0,alta,87,0,6,11.49,1
+1039,Avenida Jiménez,Quirigua,2,12,0,baja,59,1,36,1.4,0
+1040,NQS Calle 75,Portal 80,6,6,0,media,57,0,25,3.43,0
+1041,Calle 72,Avenida 68,5,6,1,media,36,0,19,2.47,0
+1042,Las Aguas,Alcalá,4,11,0,media,77,1,43,14.29,1
+1043,Calle 72,Museo del Oro,4,5,0,media,138,0,18,0.0,0
+1044,Avenida 68,Portal Norte,6,19,0,baja,89,1,35,3.23,0
+1045,Calle 26,Ricaurte,5,21,0,media,124,0,8,5.7,0
+1046,Portal 80,NQS Calle 75,1,15,0,baja,118,0,25,7.01,0
+1047,Portal 80,Calle 72,3,17,1,media,128,0,32,11.24,1
+1048,Museo del Oro,Calle 72,0,8,1,alta,67,0,18,21.52,1
+1049,Las Aguas,Héroes,1,11,1,media,93,0,30,7.95,0
+1050,Las Aguas,Calle 72,3,10,0,baja,64,0,23,0.0,0
+1051,Portal Norte,Calle 26,6,17,1,media,70,1,37,8.11,0
+1052,Avenida 68,Polo,6,18,0,baja,15,0,6,1.09,0
+1053,NQS Calle 75,Calle 100,6,10,1,baja,15,0,21,11.31,1
+1054,Museo del Oro,Alcalá,4,20,0,baja,61,1,38,1.39,0
+1055,Calle 26,Portal 80,4,13,0,media,47,1,42,2.74,0
+1056,Portal 80,Héroes,4,9,0,alta,119,0,28,18.53,1
+1057,Avenida 68,Calle 26,4,15,0,media,60,0,29,2.39,0
+1058,Calle 100,Polo,1,11,0,baja,28,0,16,9.82,0
+1059,Calle 72,Polo,1,15,0,media,54,0,13,2.9,0
+1060,Ricaurte,NQS Calle 75,1,20,0,media,80,0,10,16.12,1
+1061,Quirigua,Calle 72,5,18,0,media,62,0,26,0.24,0
+1062,Polo,Ricaurte,0,11,0,media,111,0,16,6.39,0
+1063,Museo del Oro,Quirigua,1,11,0,baja,87,1,40,1.94,0
+1064,Polo,Portal Norte,3,21,0,baja,122,0,29,2.87,0
+1065,Polo,Portal 80,4,11,0,media,61,0,19,8.98,0
+1066,Quirigua,Calle 100,5,18,0,alta,88,0,29,10.63,1
+1067,Calle 72,Portal 80,6,10,0,baja,66,0,32,0.0,0
+1068,Quirigua,Museo del Oro,1,6,0,media,73,1,40,21.38,1
+1069,Portal Norte,Portal 80,6,12,0,media,53,1,48,1.05,0
+1070,Portal Norte,Avenida Jiménez,6,5,0,media,76,1,49,7.81,0
+1071,Museo del Oro,Las Aguas,6,6,1,media,41,0,5,13.76,1
+1072,Las Aguas,Quirigua,0,14,1,media,15,1,45,0.0,0
+1073,Portal 80,Calle 72,4,13,0,media,64,0,32,0.07,0
+1074,Avenida 68,Ricaurte,0,19,1,media,171,0,22,21.15,1
+1075,NQS Calle 75,Las Aguas,5,6,0,alta,79,0,26,9.1,0
+1076,Héroes,Polo,1,13,0,alta,61,0,9,16.92,1
+1077,Las Aguas,Calle 72,6,10,1,baja,50,0,23,6.02,0
+1078,Avenida 68,Quirigua,5,10,1,media,53,0,7,9.15,0
+1079,Alcalá,Portal Norte,1,9,0,alta,72,0,7,12.13,1
+1080,Calle 72,Alcalá,4,5,0,baja,67,0,20,0.0,0
+1081,Calle 72,Héroes,3,9,1,alta,117,0,7,16.83,1
+1082,Quirigua,Calle 72,1,20,0,media,134,0,26,12.73,1
+1083,Avenida 68,Avenida Jiménez,2,10,0,alta,57,0,29,9.72,0
+1084,Alcalá,Héroes,3,16,0,media,97,0,13,14.87,1
+1085,Portal 80,Calle 100,5,15,1,baja,71,1,35,0.6,0
+1086,Avenida Jiménez,Alcalá,1,12,0,media,51,1,42,4.07,0
+1087,Polo,Portal Norte,4,21,0,baja,48,0,29,3.45,0
+1088,NQS Calle 75,Calle 72,6,10,0,baja,106,0,7,6.87,0
+1089,Portal 80,Héroes,3,20,0,media,63,0,28,4.58,0
+1090,Alcalá,Calle 26,4,13,1,baja,116,0,30,7.54,0
+1091,Héroes,Museo del Oro,1,17,1,alta,175,0,25,29.87,1
+1092,Polo,Calle 72,5,11,0,media,108,0,13,0.0,0
+1093,Portal 80,Museo del Oro,0,19,0,alta,87,1,46,14.3,1
+1094,Polo,Ricaurte,3,11,0,media,87,0,16,3.53,0
+1095,Calle 26,Polo,3,8,1,media,124,0,23,21.25,1
+1096,Las Aguas,Avenida Jiménez,2,20,1,baja,21,0,9,1.49,0
+1097,Calle 26,Museo del Oro,5,9,0,baja,17,0,8,0.0,0
+1098,Ricaurte,Héroes,2,16,1,alta,92,0,24,20.38,1
+1099,Museo del Oro,NQS Calle 75,2,13,0,baja,68,0,21,7.41,0
+1100,Portal 80,Ricaurte,2,6,0,baja,148,1,35,16.11,1
+1101,Quirigua,Héroes,0,14,1,media,67,0,22,8.55,0
+1102,Alcalá,Ricaurte,4,22,0,baja,97,1,37,0.0,0
+1103,Calle 26,Portal Norte,1,8,1,media,108,1,37,19.19,1
+1104,Polo,Avenida Jiménez,0,18,0,media,156,0,23,16.08,1
+1105,Avenida 68,Calle 100,4,8,0,alta,148,0,22,18.7,1
+1106,Portal Norte,Calle 72,5,11,0,baja,112,0,27,6.01,0
+1107,Alcalá,Héroes,0,22,1,media,93,0,13,9.66,0
+1108,Portal Norte,Las Aguas,5,10,0,media,54,1,50,3.32,0
+1109,Calle 72,Quirigua,2,17,0,alta,130,0,26,17.15,1
+1110,Alcalá,Portal 80,0,7,0,alta,72,1,41,7.55,0
+1111,Calle 100,Portal Norte,2,21,1,media,63,0,13,9.51,0
+1112,Alcalá,Calle 72,4,14,0,media,95,0,20,6.37,0
+1113,Avenida 68,Polo,1,21,0,baja,35,0,6,6.06,0
+1114,Avenida Jiménez,Portal Norte,1,8,0,baja,109,1,49,2.33,0
+1115,Polo,Museo del Oro,4,6,0,media,114,0,27,10.85,1
+1116,Quirigua,Portal Norte,3,11,0,baja,48,1,42,3.15,0
+1117,Calle 72,Avenida Jiménez,3,11,0,media,41,0,22,3.42,0
+1118,Calle 100,Portal Norte,6,5,0,baja,37,0,13,5.8,0
+1119,Héroes,Calle 72,5,21,1,alta,78,0,7,13.77,1
+1120,NQS Calle 75,Polo,1,15,0,baja,90,0,6,3.23,0
+1121,Ricaurte,Quirigua,6,16,1,alta,52,0,29,17.74,1
+1122,Héroes,NQS Calle 75,0,9,0,media,62,0,14,17.15,1
+1123,Calle 100,Las Aguas,0,7,1,alta,145,1,37,26.3,1
+1124,Quirigua,Alcalá,4,19,1,media,114,1,35,14.65,1
+1125,Polo,Portal 80,2,21,1,baja,37,0,19,3.19,0
+1126,Portal 80,Héroes,6,21,1,alta,44,0,28,22.13,1
+1127,Calle 26,Museo del Oro,0,7,0,media,126,0,8,14.08,1
+1128,NQS Calle 75,Avenida 68,6,16,1,baja,87,0,12,3.21,0
+1129,Avenida 68,Polo,3,5,1,baja,36,0,6,0.0,0
+1130,Calle 100,Quirigua,6,22,0,baja,84,0,29,1.95,0
+1131,Avenida Jiménez,Calle 26,1,14,1,alta,81,0,12,11.68,1
+1132,Ricaurte,Las Aguas,5,19,0,baja,44,0,16,3.32,0
+1133,Portal Norte,Calle 72,0,8,0,baja,136,0,27,3.42,0
+1134,Avenida 68,Portal Norte,3,17,0,media,64,1,35,12.08,1
+1135,Calle 26,Museo del Oro,6,21,0,media,61,0,8,6.33,0
+1136,Héroes,Portal 80,0,22,0,baja,33,0,28,2.05,0
+1137,Polo,Portal Norte,5,17,1,media,48,0,29,13.58,1
+1138,Museo del Oro,Avenida Jiménez,2,16,0,alta,60,0,4,16.08,1
+1139,Las Aguas,Polo,5,19,0,media,99,0,32,3.17,0
+1140,Avenida 68,Museo del Oro,6,15,1,baja,81,1,33,5.75,0
+1141,Museo del Oro,Calle 100,6,8,1,media,59,0,32,12.54,1
+1142,Alcalá,Portal 80,1,12,0,alta,66,1,41,13.38,1
+1143,Portal 80,Avenida Jiménez,0,10,1,baja,51,1,42,9.01,0
+1144,Portal 80,Avenida Jiménez,6,13,0,baja,56,1,42,0.0,0
+1145,Portal Norte,Calle 26,3,14,1,media,28,1,37,11.05,1
+1146,Calle 72,NQS Calle 75,3,22,0,alta,108,0,7,17.29,1
+1147,Museo del Oro,Alcalá,4,15,1,media,99,1,38,13.63,1
+1148,Las Aguas,Alcalá,4,13,0,baja,105,1,43,13.02,1
+1149,Alcalá,Héroes,2,8,1,alta,98,0,13,20.07,1
+1150,Quirigua,Avenida Jiménez,0,17,1,media,119,1,36,20.07,1
+1151,Polo,Ricaurte,2,14,1,baja,33,0,16,6.6,0
+1152,Portal 80,Calle 100,6,9,0,baja,52,1,35,0.71,0
+1153,Calle 100,Avenida 68,2,5,0,baja,105,0,22,6.51,0
+1154,Portal Norte,Quirigua,2,5,0,alta,58,1,42,9.57,0
+1155,Calle 26,Avenida 68,0,7,1,alta,80,0,29,19.4,1
+1156,Héroes,Avenida 68,6,12,0,alta,71,0,15,4.74,0
+1157,Alcalá,Ricaurte,3,22,1,baja,24,1,37,7.44,0
+1158,Museo del Oro,Portal Norte,5,21,0,baja,70,1,45,10.54,1
+1159,NQS Calle 75,Polo,0,12,0,alta,47,0,6,0.0,0
+1160,Calle 72,Ricaurte,2,16,0,media,131,0,17,3.56,0
+1161,Ricaurte,Avenida 68,2,14,0,alta,71,0,22,10.88,1
+1162,Calle 72,Museo del Oro,6,19,0,media,79,0,18,4.68,0
+1163,Calle 100,Héroes,2,19,0,alta,126,0,7,12.28,1
+1164,Calle 26,Ricaurte,0,13,1,baja,100,0,8,3.11,0
+1165,Las Aguas,Quirigua,2,5,0,media,71,1,45,13.6,1
+1166,Calle 72,Portal 80,0,17,0,alta,126,0,32,9.99,0
+1167,Avenida 68,Alcalá,0,21,0,media,63,0,28,7.89,0
+1168,Calle 72,Calle 26,2,22,0,media,17,0,10,8.02,0
+1169,Alcalá,Quirigua,1,8,0,alta,115,1,35,14.89,1
+1170,Portal 80,Polo,6,8,0,alta,70,0,19,0.15,0
+1171,Ricaurte,Portal 80,2,11,0,alta,53,1,35,14.55,1
+1172,NQS Calle 75,Museo del Oro,3,11,0,baja,25,0,21,0.6,0
+1173,Ricaurte,Las Aguas,4,22,0,alta,71,0,16,9.02,0
+1174,Portal 80,NQS Calle 75,4,11,0,baja,63,0,25,2.76,0
+1175,Calle 100,Quirigua,2,9,0,alta,133,0,29,11.98,1
+1176,Ricaurte,Museo del Oro,3,5,0,media,88,0,11,5.85,0
+1177,Avenida Jiménez,Ricaurte,4,13,0,media,79,0,7,3.55,0
+1178,Calle 100,Calle 72,1,8,1,media,155,0,14,16.23,1
+1179,Ricaurte,Héroes,3,8,1,media,180,0,24,20.99,1
+1180,Quirigua,Portal Norte,1,11,0,baja,52,1,42,0.24,0
+1181,Avenida Jiménez,Calle 72,0,9,0,alta,118,0,22,18.1,1
+1182,Alcalá,Portal 80,3,14,0,media,69,1,41,6.48,0
+1183,Museo del Oro,NQS Calle 75,6,14,1,media,40,0,21,8.78,0
+1184,NQS Calle 75,Avenida Jiménez,5,15,0,alta,102,0,17,15.79,1
+1185,Calle 72,Calle 26,5,15,0,baja,59,0,10,0.89,0
+1186,Ricaurte,Calle 26,5,20,1,alta,93,0,8,20.03,1
+1187,Calle 100,Avenida 68,4,6,0,media,68,0,22,18.18,1
+1188,NQS Calle 75,Quirigua,4,14,0,baja,63,0,19,0.0,0
+1189,Calle 100,Calle 72,3,22,0,media,20,0,14,10.04,1
+1190,NQS Calle 75,Alcalá,1,20,0,media,30,0,27,15.06,1
+1191,Quirigua,Portal Norte,0,11,1,media,18,1,42,8.7,0
+1192,Avenida 68,Calle 100,4,18,0,media,126,0,22,10.48,1
+1193,Portal 80,Avenida 68,4,15,1,media,15,0,13,9.43,0
+1194,NQS Calle 75,Calle 72,6,11,0,media,50,0,7,10.43,1
+1195,Héroes,Calle 100,4,22,0,baja,54,0,7,5.45,0
+1196,Avenida Jiménez,Ricaurte,4,13,1,media,15,0,7,16.82,1
+1197,Ricaurte,Calle 100,2,17,0,alta,102,0,31,19.02,1
+1198,Polo,Héroes,0,17,1,media,110,0,9,11.17,1
+1199,Polo,Alcalá,4,14,0,media,61,0,22,2.76,0
+1200,Calle 26,Portal 80,1,10,0,media,96,1,42,5.91,0
+1201,NQS Calle 75,Avenida 68,0,13,0,baja,46,0,12,0.0,0
+1202,Polo,Ricaurte,0,20,1,baja,15,0,16,2.31,0
+1203,Avenida 68,Quirigua,0,16,0,alta,111,0,7,13.83,1
+1204,Avenida 68,Polo,4,18,1,media,85,0,6,19.07,1
+1205,Polo,Calle 100,0,16,0,baja,94,0,16,5.67,0
+1206,Las Aguas,Portal 80,4,13,1,alta,37,1,51,14.91,1
+1207,NQS Calle 75,Ricaurte,2,22,0,baja,104,0,10,8.5,0
+1208,NQS Calle 75,Alcalá,2,7,0,baja,120,0,27,0.0,0
+1209,Portal Norte,Quirigua,5,22,1,alta,32,1,42,16.05,1
+1210,Polo,Portal Norte,5,20,0,alta,35,0,29,16.9,1
+1211,Héroes,Polo,1,5,1,media,15,0,9,12.37,1
+1212,NQS Calle 75,Calle 100,2,5,1,baja,26,0,21,0.36,0
+1213,Quirigua,Avenida Jiménez,0,11,0,media,64,1,36,8.94,0
+1214,Alcalá,NQS Calle 75,2,20,0,media,15,0,27,6.83,0
+1215,Alcalá,Ricaurte,5,20,1,baja,81,1,37,0.79,0
+1216,Polo,NQS Calle 75,1,10,0,media,57,0,6,10.89,1
+1217,NQS Calle 75,Las Aguas,5,20,1,media,75,0,26,11.85,1
+1218,Polo,Avenida 68,5,9,0,alta,129,0,6,13.49,1
+1219,Calle 72,Héroes,1,12,0,alta,60,0,7,9.37,0
+1220,Portal Norte,Ricaurte,6,16,0,alta,83,1,44,9.26,0
+1221,Avenida 68,Calle 100,3,20,0,baja,23,0,22,0.0,0
+1222,Alcalá,NQS Calle 75,3,22,0,baja,76,0,27,4.01,0
+1223,Polo,Alcalá,1,14,0,media,84,0,22,1.66,0
+1224,Portal 80,Avenida 68,2,6,1,media,108,0,13,22.53,1
+1225,Calle 26,Ricaurte,4,16,1,alta,91,0,8,29.24,1
+1226,Portal 80,Avenida Jiménez,2,17,0,alta,68,1,42,9.36,0
+1227,Calle 72,NQS Calle 75,5,15,1,alta,59,0,7,12.11,1
+1228,Ricaurte,Calle 26,5,8,1,baja,20,0,8,8.58,0
+1229,Calle 72,Quirigua,4,8,0,media,81,0,26,9.96,0
+1230,Polo,Calle 72,6,22,0,alta,33,0,13,6.52,0
+1231,Calle 72,Calle 26,3,17,0,media,130,0,10,11.49,1
+1232,Portal Norte,Héroes,1,11,1,baja,64,0,20,9.38,0
+1233,Héroes,Alcalá,6,14,0,alta,90,0,13,12.63,1
+1234,Portal Norte,Calle 100,6,14,0,baja,23,0,13,0.0,0
+1235,NQS Calle 75,Museo del Oro,3,7,0,baja,153,0,21,5.33,0
+1236,Avenida Jiménez,Portal 80,0,18,1,alta,88,1,42,24.9,1
+1237,Héroes,Avenida 68,2,14,0,baja,22,0,15,0.0,0
+1238,Héroes,Alcalá,4,9,1,media,53,0,13,7.66,0
+1239,Calle 72,NQS Calle 75,4,10,0,media,64,0,7,11.18,1
+1240,Calle 100,Ricaurte,2,19,0,alta,104,0,31,12.35,1
+1241,Quirigua,Polo,6,8,1,baja,43,0,13,11.07,1
+1242,Ricaurte,Quirigua,4,21,0,media,88,0,29,6.57,0
+1243,Héroes,Alcalá,0,14,0,baja,82,0,13,2.06,0
+1244,Calle 72,Alcalá,2,17,0,media,103,0,20,11.86,1
+1245,Avenida 68,Portal Norte,4,6,0,media,98,1,35,0.89,0
+1246,Las Aguas,Calle 26,6,9,1,baja,36,0,13,4.96,0
+1247,Museo del Oro,Las Aguas,2,9,0,alta,95,0,5,18.25,1
+1248,Quirigua,Calle 100,2,7,0,alta,126,0,29,19.73,1
+1249,Avenida Jiménez,Avenida 68,4,21,0,media,69,0,29,5.87,0
+1250,Museo del Oro,Ricaurte,3,21,1,baja,45,0,11,18.55,1
+1251,NQS Calle 75,Héroes,1,19,0,baja,116,0,14,7.7,0
+1252,NQS Calle 75,Avenida Jiménez,4,18,1,media,90,0,17,14.84,1
+1253,Avenida Jiménez,Ricaurte,4,9,0,media,116,0,7,2.74,0
+1254,Museo del Oro,Portal Norte,6,10,0,alta,82,1,45,19.05,1
+1255,Ricaurte,Calle 100,5,6,0,baja,50,0,31,0.0,0
+1256,Portal 80,Ricaurte,2,11,0,baja,68,1,35,5.46,0
+1257,Ricaurte,Avenida Jiménez,3,22,1,baja,61,0,7,0.0,0
+1258,NQS Calle 75,Quirigua,0,5,0,media,87,0,19,0.0,0
+1259,Alcalá,Portal Norte,1,22,0,alta,95,0,7,14.32,1
+1260,Portal 80,Quirigua,2,13,1,baja,68,0,6,2.67,0
+1261,Portal Norte,Museo del Oro,5,17,0,baja,70,1,45,0.0,0
+1262,Las Aguas,Avenida Jiménez,0,5,0,alta,77,0,9,6.27,0
+1263,Museo del Oro,Ricaurte,4,8,0,media,109,0,11,20.81,1
+1264,Polo,Ricaurte,1,21,0,media,139,0,16,6.31,0
+1265,Portal 80,Calle 26,0,13,0,media,96,1,42,11.76,1
+1266,Avenida Jiménez,Museo del Oro,6,12,1,baja,96,0,4,10.2,1
+1267,Avenida 68,Héroes,3,5,0,media,48,0,15,5.89,0
+1268,Avenida 68,NQS Calle 75,4,22,0,baja,105,0,12,2.98,0
+1269,Avenida 68,Portal 80,2,17,0,alta,100,0,13,19.06,1
+1270,Calle 26,NQS Calle 75,2,8,1,media,120,0,17,10.37,1
+1271,Polo,Calle 26,6,12,0,baja,41,0,23,8.15,0
+1272,Portal 80,Alcalá,4,20,0,media,44,1,41,3.62,0
+1273,Avenida 68,NQS Calle 75,4,6,1,alta,72,0,12,21.66,1
+1274,Avenida 68,Museo del Oro,5,12,1,media,79,1,33,16.74,1
+1275,Portal Norte,Las Aguas,2,14,1,baja,84,1,50,10.02,1
+1276,Museo del Oro,Héroes,5,18,1,media,34,0,25,9.62,0
+1277,Avenida 68,Portal 80,0,21,1,alta,112,0,13,12.5,1
+1278,Avenida Jiménez,Calle 72,6,21,1,media,30,0,22,3.96,0
+1279,Héroes,Calle 26,1,14,0,media,79,0,17,0.3,0
+1280,Avenida Jiménez,Ricaurte,2,12,0,media,71,0,7,0.0,0
+1281,Portal 80,Calle 26,2,8,0,media,71,1,42,13.33,1
+1282,Calle 72,Avenida 68,3,7,0,alta,87,0,19,20.17,1
+1283,NQS Calle 75,Museo del Oro,6,18,0,media,76,0,21,0.0,0
+1284,Quirigua,Las Aguas,6,17,0,baja,31,1,45,3.47,0
+1285,NQS Calle 75,Polo,0,17,0,media,73,0,6,2.22,0
+1286,Las Aguas,NQS Calle 75,5,21,1,baja,80,0,26,0.35,0
+1287,Las Aguas,NQS Calle 75,1,22,0,media,82,0,26,0.08,0
+1288,Calle 26,Museo del Oro,0,8,1,alta,111,0,8,20.88,1
+1289,Portal 80,NQS Calle 75,2,12,0,baja,70,0,25,0.0,0
+1290,Alcalá,Portal 80,2,13,0,baja,52,1,41,4.11,0
+1291,Avenida 68,Calle 26,6,19,1,baja,44,0,29,5.32,0
+1292,Las Aguas,Quirigua,6,10,0,media,82,1,45,4.47,0
+1293,Héroes,NQS Calle 75,2,16,0,media,107,0,14,10.64,1
+1294,Portal 80,Polo,2,18,0,alta,123,0,19,19.33,1
+1295,Calle 26,Avenida Jiménez,3,9,0,media,74,0,12,7.01,0
+1296,Portal Norte,Portal 80,5,15,0,media,53,1,48,6.8,0
+1297,Alcalá,Polo,0,19,1,alta,118,0,22,20.25,1
+1298,NQS Calle 75,Quirigua,3,16,1,alta,77,0,19,18.31,1
+1299,Portal Norte,Alcalá,5,18,0,media,81,0,7,7.7,0
+1300,NQS Calle 75,Avenida Jiménez,6,9,0,baja,49,0,17,1.55,0
+1301,Calle 26,Ricaurte,0,12,0,baja,78,0,8,3.83,0
+1302,Las Aguas,Ricaurte,2,9,0,media,99,0,16,1.12,0
+1303,Portal Norte,Alcalá,6,17,1,media,72,0,7,6.51,0
+1304,Polo,Ricaurte,5,5,1,baja,113,0,16,14.29,1
+1305,Calle 100,Avenida Jiménez,4,8,0,alta,137,1,36,19.12,1
+1306,Alcalá,Portal Norte,3,21,0,media,16,0,7,7.2,0
+1307,Calle 100,Portal 80,1,17,1,alta,65,1,35,16.29,1
+1308,Portal 80,Quirigua,2,21,1,alta,127,0,6,19.27,1
+1309,Héroes,Calle 72,6,21,0,media,64,0,7,3.1,0
+1310,Héroes,Ricaurte,2,14,0,media,50,0,24,6.74,0
+1311,NQS Calle 75,Calle 100,3,7,0,media,104,0,21,19.65,1
+1312,Ricaurte,Museo del Oro,0,13,0,media,58,0,11,7.49,0
+1313,Alcalá,Museo del Oro,2,20,1,media,42,1,38,10.8,1
+1314,NQS Calle 75,Héroes,2,6,0,baja,118,0,14,1.14,0
+1315,Héroes,NQS Calle 75,6,12,0,baja,83,0,14,2.79,0
+1316,Calle 100,Avenida Jiménez,4,17,1,baja,101,1,36,15.3,1
+1317,Calle 72,Polo,6,8,0,media,93,0,13,6.16,0
+1318,Ricaurte,Polo,0,19,0,alta,110,0,16,21.91,1
+1319,Las Aguas,Calle 100,2,14,0,baja,101,1,37,4.91,0
+1320,Portal 80,Alcalá,3,5,1,baja,90,1,41,11.93,1
+1321,Calle 26,Avenida Jiménez,6,10,0,baja,108,0,12,4.66,0
+1322,Calle 26,Calle 72,6,15,0,baja,25,0,10,11.03,1
+1323,Avenida Jiménez,Ricaurte,0,13,0,baja,74,0,7,4.89,0
+1324,Las Aguas,Calle 72,0,20,0,media,69,0,23,0.0,0
+1325,Quirigua,Calle 100,0,6,0,media,104,0,29,13.25,1
+1326,Calle 26,Alcalá,4,9,0,alta,110,0,30,8.6,0
+1327,Portal 80,Museo del Oro,3,20,1,media,67,1,46,12.96,1
+1328,Calle 100,Avenida 68,3,19,0,baja,93,0,22,2.06,0
+1329,Las Aguas,Museo del Oro,3,7,1,baja,91,0,5,8.08,0
+1330,Las Aguas,Calle 72,2,17,0,media,105,0,23,11.52,1
+1331,Alcalá,Museo del Oro,4,11,1,media,20,1,38,11.7,1
+1332,Ricaurte,Polo,1,11,1,media,46,0,16,14.84,1
+1333,Calle 26,Las Aguas,2,18,0,alta,87,0,13,10.35,1
+1334,Avenida 68,Polo,2,22,1,media,63,0,6,22.09,1
+1335,Portal 80,Quirigua,5,9,1,media,70,0,6,10.69,1
+1336,Las Aguas,Polo,1,17,0,media,113,0,32,15.26,1
+1337,Portal Norte,Polo,5,19,0,baja,50,0,29,12.19,1
+1338,Calle 26,Las Aguas,1,20,1,baja,55,0,13,10.36,1
+1339,Museo del Oro,Portal Norte,5,6,0,baja,50,1,45,7.96,0
+1340,Calle 100,Quirigua,3,6,1,baja,77,0,29,9.44,0
+1341,Portal 80,Héroes,0,17,0,alta,44,0,28,9.45,0
+1342,Avenida Jiménez,Calle 26,1,12,0,baja,114,0,12,11.79,1
+1343,NQS Calle 75,Calle 100,2,16,0,alta,140,0,21,20.96,1
+1344,Calle 26,Museo del Oro,3,15,0,media,40,0,8,6.22,0
+1345,Héroes,Calle 26,6,8,1,baja,69,0,17,4.54,0
+1346,Portal 80,Calle 100,5,5,0,alta,99,1,35,9.08,0
+1347,Museo del Oro,Calle 26,4,22,0,alta,49,0,8,8.94,0
+1348,Quirigua,Polo,2,6,0,alta,15,0,13,14.31,1
+1349,Quirigua,Museo del Oro,3,17,1,alta,70,1,40,23.7,1
+1350,Museo del Oro,Quirigua,3,15,0,baja,70,1,40,10.2,1
+1351,Quirigua,Avenida Jiménez,0,17,1,baja,123,1,36,14.03,1
+1352,Avenida Jiménez,Alcalá,5,17,0,media,15,1,42,9.95,0
+1353,Ricaurte,Avenida Jiménez,5,7,0,baja,61,0,7,8.38,0
+1354,Ricaurte,Museo del Oro,1,10,1,baja,31,0,11,0.0,0
+1355,Alcalá,Avenida 68,2,13,0,baja,83,0,28,5.09,0
+1356,Avenida 68,Avenida Jiménez,0,10,0,baja,52,0,29,1.9,0
+1357,Alcalá,Polo,2,8,0,alta,100,0,22,14.75,1
+1358,Avenida Jiménez,Héroes,1,19,1,alta,110,0,29,21.56,1
+1359,Portal 80,Calle 26,4,17,1,media,64,1,42,11.86,1
+1360,Museo del Oro,Polo,2,22,1,baja,60,0,27,3.94,0
+1361,Calle 72,NQS Calle 75,5,22,0,media,24,0,7,0.0,0
+1362,Portal Norte,Calle 100,3,9,0,media,89,0,13,8.34,0
+1363,NQS Calle 75,Museo del Oro,1,8,0,media,139,0,21,12.95,1
+1364,Avenida 68,Portal Norte,3,17,0,alta,146,1,35,20.06,1
+1365,NQS Calle 75,Calle 72,5,15,1,alta,86,0,7,22.68,1
+1366,Ricaurte,Calle 100,0,20,0,alta,64,0,31,13.11,1
+1367,Calle 100,Portal 80,3,19,1,alta,87,1,35,23.31,1
+1368,Calle 100,NQS Calle 75,3,5,0,alta,41,0,21,1.31,0
+1369,Calle 100,Polo,3,16,0,media,103,0,16,19.73,1
+1370,Alcalá,Las Aguas,2,16,1,media,140,1,43,16.81,1
+1371,Museo del Oro,Polo,5,20,0,baja,107,0,27,4.92,0
+1372,Avenida 68,Calle 72,6,8,0,media,51,0,19,10.65,1
+1373,Calle 26,NQS Calle 75,3,19,0,media,69,0,17,10.05,1
+1374,Avenida 68,Museo del Oro,6,7,1,baja,15,1,33,5.74,0
+1375,Ricaurte,Portal 80,2,20,0,media,18,1,35,14.73,1
+1376,Alcalá,Héroes,0,13,1,media,101,0,13,17.45,1
+1377,Portal Norte,Polo,4,5,0,alta,54,0,29,17.16,1
+1378,Héroes,Avenida Jiménez,4,8,0,alta,118,0,29,14.39,1
+1379,Calle 100,Ricaurte,3,21,0,media,62,0,31,0.24,0
+1380,Quirigua,Héroes,0,16,0,alta,95,0,22,14.91,1
+1381,Héroes,Calle 26,3,10,0,baja,85,0,17,0.0,0
+1382,Calle 100,Portal Norte,2,17,0,media,54,0,13,9.17,0
+1383,Héroes,Avenida 68,4,22,1,media,47,0,15,14.22,1
+1384,Calle 72,Calle 26,6,11,0,alta,76,0,10,18.5,1
+1385,Portal Norte,Ricaurte,3,21,0,baja,22,1,44,0.0,0
+1386,Héroes,Calle 26,4,17,0,media,117,0,17,9.29,0
+1387,Polo,Avenida 68,3,18,0,alta,88,0,6,12.23,1
+1388,Portal 80,Avenida 68,2,15,1,baja,61,0,13,0.87,0
+1389,Las Aguas,Calle 100,0,19,0,alta,101,1,37,12.25,1
+1390,Avenida 68,Las Aguas,4,19,0,media,87,1,38,19.24,1
+1391,Calle 72,Calle 26,1,14,0,media,82,0,10,12.39,1
+1392,Las Aguas,Héroes,5,10,0,alta,128,0,30,7.59,0
+1393,Las Aguas,Portal 80,2,12,1,media,15,1,51,9.72,0
+1394,Portal 80,NQS Calle 75,6,9,0,baja,80,0,25,7.05,0
+1395,Calle 100,NQS Calle 75,2,15,0,baja,81,0,21,4.88,0
+1396,Calle 100,Avenida 68,0,5,0,media,64,0,22,3.78,0
+1397,Quirigua,Avenida Jiménez,0,12,1,media,55,1,36,19.59,1
+1398,Héroes,Quirigua,3,9,0,baja,68,0,22,0.0,0
+1399,Las Aguas,NQS Calle 75,5,22,0,media,15,0,26,4.4,0
+1400,Calle 100,Héroes,2,5,0,media,24,0,7,9.97,0
+1401,Avenida Jiménez,Calle 72,3,16,1,media,98,0,22,8.31,0
+1402,Héroes,Avenida 68,1,9,0,alta,160,0,15,23.99,1
+1403,Portal 80,Museo del Oro,3,5,1,baja,25,1,46,7.19,0
+1404,Calle 72,Avenida 68,5,13,0,media,71,0,19,0.0,0
+1405,Avenida 68,Calle 26,4,14,0,baja,75,0,29,7.88,0
+1406,Calle 26,Calle 100,3,18,1,alta,126,0,24,8.65,0
+1407,Alcalá,Ricaurte,6,20,0,baja,16,1,37,9.86,0
+1408,Portal 80,Museo del Oro,0,17,1,baja,69,1,46,15.82,1
+1409,Ricaurte,Quirigua,5,19,0,baja,111,0,29,0.0,0
+1410,Calle 72,Avenida Jiménez,5,22,0,media,52,0,22,6.44,0
+1411,Quirigua,Alcalá,5,19,0,baja,78,1,35,8.64,0
+1412,Museo del Oro,Calle 100,5,6,0,baja,85,0,32,2.62,0
+1413,Calle 72,Quirigua,3,15,0,media,21,0,26,12.75,1
+1414,Alcalá,Héroes,4,15,0,alta,30,0,13,8.97,0
+1415,Quirigua,Avenida Jiménez,4,12,0,baja,42,1,36,0.0,0
+1416,Calle 72,Héroes,5,8,0,alta,51,0,7,20.85,1
+1417,Calle 100,Alcalá,6,18,0,media,77,0,6,10.97,1
+1418,Avenida Jiménez,Portal Norte,2,12,0,alta,15,1,49,8.83,0
+1419,Avenida Jiménez,Alcalá,1,13,0,media,52,1,42,2.4,0
+1420,Ricaurte,Avenida 68,6,6,0,baja,56,0,22,0.24,0
+1421,Polo,Avenida 68,0,21,1,media,15,0,6,2.67,0
+1422,NQS Calle 75,Portal Norte,0,12,0,alta,48,1,34,6.35,0
+1423,Portal Norte,NQS Calle 75,4,9,1,media,117,1,34,13.28,1
+1424,Las Aguas,Héroes,2,19,0,baja,62,0,30,5.18,0
+1425,Avenida Jiménez,Héroes,6,17,0,media,92,0,29,3.05,0
+1426,Héroes,Quirigua,4,5,1,baja,40,0,22,7.91,0
+1427,Portal Norte,Avenida Jiménez,5,12,0,baja,48,1,49,3.02,0
+1428,Las Aguas,Museo del Oro,1,11,0,media,51,0,5,8.85,0
+1429,Quirigua,Polo,0,5,0,baja,15,0,13,3.93,0
+1430,Avenida Jiménez,Polo,6,19,0,media,82,0,23,4.53,0
+1431,Héroes,Avenida Jiménez,3,16,0,media,71,0,29,10.85,1
+1432,Las Aguas,Ricaurte,5,5,0,baja,46,0,16,7.64,0
+1433,Las Aguas,Museo del Oro,3,8,1,media,118,0,5,11.16,1
+1434,Calle 72,Quirigua,3,22,0,media,60,0,26,7.14,0
+1435,Portal Norte,Calle 26,6,9,0,alta,54,1,37,17.8,1
+1436,Alcalá,Avenida Jiménez,4,8,0,alta,80,1,42,11.68,1
+1437,Avenida Jiménez,NQS Calle 75,3,16,0,alta,45,0,17,7.86,0
+1438,Polo,Las Aguas,4,11,0,baja,114,0,32,14.51,1
+1439,Ricaurte,Museo del Oro,5,20,0,media,55,0,11,14.55,1
+1440,Alcalá,Las Aguas,0,13,0,baja,15,1,43,0.95,0
+1441,Avenida Jiménez,Las Aguas,1,12,0,media,127,0,9,2.15,0
+1442,Ricaurte,NQS Calle 75,5,21,0,baja,63,0,10,2.38,0
+1443,Avenida Jiménez,Las Aguas,1,15,0,baja,30,0,9,0.0,0
+1444,Quirigua,Avenida Jiménez,3,17,1,media,118,1,36,17.06,1
+1445,Portal Norte,Museo del Oro,0,17,1,media,122,1,45,8.41,0
+1446,Las Aguas,Calle 72,6,11,1,baja,60,0,23,12.24,1
+1447,Avenida Jiménez,Calle 100,5,8,0,baja,37,1,36,0.0,0
+1448,Avenida Jiménez,Museo del Oro,0,19,0,alta,121,0,4,16.83,1
+1449,Museo del Oro,Calle 26,6,17,1,alta,63,0,8,10.3,1
+1450,Ricaurte,Quirigua,4,22,0,alta,77,0,29,10.32,1
+1451,Ricaurte,Calle 72,2,20,1,baja,26,0,17,0.0,0
+1452,Museo del Oro,Portal 80,1,12,0,media,63,1,46,2.66,0
+1453,Quirigua,Museo del Oro,3,16,1,alta,54,1,40,14.64,1
+1454,Calle 100,Las Aguas,1,7,0,baja,121,1,37,7.78,0
+1455,Ricaurte,Calle 72,6,10,0,media,61,0,17,5.27,0
+1456,Ricaurte,Avenida 68,4,21,0,baja,34,0,22,0.44,0
+1457,Museo del Oro,Calle 72,3,16,0,alta,32,0,18,17.95,1
+1458,Calle 26,Quirigua,4,9,1,alta,154,1,36,28.08,1
+1459,Las Aguas,Héroes,0,15,0,media,69,0,30,3.98,0
+1460,Calle 100,Ricaurte,0,9,0,baja,91,0,31,6.78,0
+1461,Calle 72,NQS Calle 75,1,16,0,alta,99,0,7,11.68,1
+1462,Las Aguas,Héroes,4,19,0,media,116,0,30,9.46,0
+1463,Alcalá,NQS Calle 75,0,7,0,alta,115,0,27,14.26,1
+1464,Ricaurte,NQS Calle 75,4,7,1,baja,41,0,10,0.7,0
+1465,Quirigua,Calle 100,6,19,0,baja,59,0,29,0.47,0
+1466,Ricaurte,Portal 80,5,18,1,alta,59,1,35,26.84,1
+1467,Las Aguas,Avenida Jiménez,5,8,0,media,68,0,9,10.17,1
+1468,Calle 26,Calle 100,2,22,1,alta,62,0,24,14.55,1
+1469,Ricaurte,Museo del Oro,4,11,0,media,142,0,11,5.3,0
+1470,Avenida Jiménez,Quirigua,0,7,1,alta,130,1,36,20.68,1
+1471,Ricaurte,Polo,6,22,0,media,110,0,16,0.74,0
+1472,Polo,Calle 26,4,13,0,alta,126,0,23,9.87,0
+1473,NQS Calle 75,Calle 26,6,5,0,media,78,0,17,2.22,0
+1474,Avenida Jiménez,Las Aguas,6,20,1,alta,125,0,9,15.12,1
+1475,Las Aguas,Alcalá,0,8,0,alta,91,1,43,11.93,1
+1476,Avenida 68,Héroes,0,13,0,baja,94,0,15,3.64,0
+1477,Calle 100,Museo del Oro,3,20,0,alta,80,0,32,7.94,0
+1478,Museo del Oro,Avenida 68,6,9,0,media,56,1,33,17.38,1
+1479,Museo del Oro,Avenida Jiménez,3,17,0,media,93,0,4,17.28,1
+1480,Quirigua,Calle 72,0,15,1,alta,21,0,26,24.89,1
+1481,Avenida Jiménez,Alcalá,0,13,0,baja,33,1,42,3.87,0
+1482,Portal Norte,Avenida Jiménez,2,9,1,media,92,1,49,28.06,1
+1483,Ricaurte,Calle 100,3,10,1,media,52,0,31,13.2,1
+1484,Calle 26,Héroes,5,15,0,alta,86,0,17,12.1,1
+1485,Las Aguas,NQS Calle 75,4,9,0,baja,159,0,26,14.45,1
+1486,Alcalá,Avenida 68,2,5,0,media,119,0,28,8.79,0
+1487,Calle 26,NQS Calle 75,4,21,0,alta,74,0,17,6.43,0
+1488,Calle 26,NQS Calle 75,0,16,1,alta,123,0,17,21.87,1
+1489,Calle 72,Héroes,6,15,0,media,84,0,7,5.26,0
+1490,NQS Calle 75,Héroes,0,16,0,alta,63,0,14,15.17,1
+1491,Portal Norte,NQS Calle 75,6,12,0,baja,113,1,34,4.63,0
+1492,Las Aguas,Polo,5,5,1,media,46,0,32,10.68,1
+1493,NQS Calle 75,Quirigua,2,17,0,alta,79,0,19,12.15,1
+1494,Avenida 68,Héroes,0,8,1,alta,91,0,15,22.26,1
+1495,Calle 72,Avenida Jiménez,2,14,1,media,59,0,22,16.6,1
+1496,Museo del Oro,NQS Calle 75,1,11,0,baja,28,0,21,4.63,0
+1497,Portal 80,Alcalá,1,8,1,media,132,1,41,21.19,1
+1498,Calle 26,Museo del Oro,4,14,0,media,33,0,8,0.66,0
+1499,Polo,Las Aguas,0,6,0,media,102,0,32,10.77,1
+1500,NQS Calle 75,Héroes,6,11,1,baja,64,0,14,3.9,0

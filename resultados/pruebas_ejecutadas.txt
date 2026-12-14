@@ -1,0 +1,17 @@
+test_01_red_academica_tiene_15_estaciones_y_17_tramos (test_modelo.PruebasModelo.test_01_red_academica_tiene_15_estaciones_y_17_tramos) ... ok
+test_02_red_tiene_camino_para_portal_80_a_las_aguas (test_modelo.PruebasModelo.test_02_red_tiene_camino_para_portal_80_a_las_aguas) ... ok
+test_03_reproducibilidad_semilla (test_modelo.PruebasModelo.test_03_reproducibilidad_semilla) ... ok
+test_04_semilla_diferente_produce_datos_diferentes (test_modelo.PruebasModelo.test_04_semilla_diferente_produce_datos_diferentes) ... ok
+test_05_sin_valores_nulos (test_modelo.PruebasModelo.test_05_sin_valores_nulos) ... ok
+test_06_validaciones_aprobadas (test_modelo.PruebasModelo.test_06_validaciones_aprobadas) ... ok
+test_07_sin_fuga_de_informacion (test_modelo.PruebasModelo.test_07_sin_fuga_de_informacion) ... ok
+test_08_dos_clases_presentes (test_modelo.PruebasModelo.test_08_dos_clases_presentes) ... ok
+test_09_regla_clase_corresponde_a_demora (test_modelo.PruebasModelo.test_09_regla_clase_corresponde_a_demora) ... ok
+test_10_train_test_sin_filas_compartidas (test_modelo.PruebasModelo.test_10_train_test_sin_filas_compartidas) ... ok
+test_11_modelo_entrena_y_predice (test_modelo.PruebasModelo.test_11_modelo_entrena_y_predice) ... ok
+test_12_procesa_categoria_desconocida (test_modelo.PruebasModelo.test_12_procesa_categoria_desconocida) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.146s
+
+OK

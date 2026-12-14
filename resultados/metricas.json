@@ -1,0 +1,25 @@
+{
+  "dataset": "SIMULADO - NO OPERATIVO",
+  "cantidad_filas": 1500,
+  "entrenamiento_filas": 1200,
+  "prueba_filas": 300,
+  "semilla": 42,
+  "regla_clase_positiva": "demora_min_simulada >= 10 min",
+  "accuracy": 0.7667,
+  "precision": 0.7364,
+  "recall": 0.7252,
+  "f1": 0.7308,
+  "f1_validacion_cruzada_promedio": 0.7182,
+  "f1_validacion_cruzada_desviacion": 0.0396,
+  "matriz_confusion": [
+    [
+      135,
+      34
+    ],
+    [
+      36,
+      95
+    ]
+  ],
+  "prevalencia_demora_alta": 0.4373
+}

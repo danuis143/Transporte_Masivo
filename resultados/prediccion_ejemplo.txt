@@ -1,0 +1,2 @@
+Predicción SIMULADA: Demora alta (>=10 min)
+Probabilidad estimada por el árbol: 92.0% (NO calibrada, NO aplicable a viajes reales)
